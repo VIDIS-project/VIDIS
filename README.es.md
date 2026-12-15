@@ -1,5 +1,7 @@
 # VIDIS — Extracción de información clínica para investigación
 
+[English](README.md) · Español
+
 VIDIS (CU-04) ayuda al personal investigador a convertir documentos clínicos en datos estructurados para estudios. La aplicación local ingiere PDF y notas de un paciente declarado, propone valores con evidencia de origen, los mapea al catálogo de variables REDCap y permite revisarlos antes de exportar un CSV local.
 
 **Proyecto académico · Grado en Inteligencia Artificial, Universidade de Santiago de Compostela · Caso de uso de IDIS-FPGMX.** VIDIS es un prototipo de investigación, no un producto validado clínicamente ni una implantación institucional.
@@ -14,6 +16,19 @@ VIDIS (CU-04) ayuda al personal investigador a convertir documentos clínicos en
 - Exportación local a CSV de los datos de investigación revisados.
 - Backend Python, frontend React/TypeScript, tests y dependencias bloqueadas.
 
+## Tecnologías
+
+| Tecnología | Uso en este repositorio |
+|---|---|
+| Python, FastAPI, Pydantic | Backend, API local y contratos validados. |
+| PyMuPDF | Lectura de texto digital y manejo de PDF. |
+| PaddleOCR, Tesseract | Rutas OCR locales opcionales; motores y pesos se instalan por separado. |
+| Ollama | LLM local opcional mediante HTTP local; la aplicación no necesita inferencia en la nube. |
+| React, TypeScript, Vite | Aplicación web y compilación de producción. |
+| Bun | Instalación bloqueada de dependencias y scripts del frontend. |
+| uv | Entorno y dependencias Python bloqueadas. |
+| Vitest, pytest | El frontend usa Vitest. Las pruebas Python usan `unittest`; este repositorio no usa pytest. |
+
 ## Arquitectura
 
 ```mermaid
@@ -26,10 +41,10 @@ flowchart TB
     DOC -.->|"Resolver evidencia en el original"| RCP
     RCP -->|"Campos preparados y motivos pendientes"| REV["REV · Revisión humana<br/>consultar origen y decidir"]
     REV --> CSV["CSV local revisado"]
-    RCP -.->|"Existe módulo INC; integración real no validada"| INC["INC · Incorporación institucional"]
+    REV -->|"Después de la revisión humana"| INC["INC opcional · Incorporación institucional"]
 ```
 
-DOC entrega a CLI los bloques documentales con su procedencia. CLI devuelve candidatos, cobertura de búsqueda y referencias de evidencia; no toma la decisión final sobre los datos del estudio. RCP mapea los candidatos usando el catálogo seleccionado y conserva los enlaces a sus fuentes. La persona revisora consulta el original y acepta, corrige, rechaza o deja pendiente cada propuesta. El CSV se exporta después de revisar. El módulo INC existe, pero no se ha validado una integración institucional real.
+DOC entrega a CLI los bloques documentales con su procedencia, según el [contrato documental](src/cu04/contracts/documental.py). CLI devuelve candidatos, cobertura de búsqueda y referencias de evidencia, según el [contrato clínico](src/cu04/contracts/clinico.py); no toma la decisión final sobre los datos del estudio. RCP mapea los candidatos usando el catálogo seleccionado y conserva la cadena de evidencias, según el [contrato de preparación](src/cu04/contracts/preparacion.py). La persona revisora consulta el original y acepta, corrige, rechaza o deja pendiente cada propuesta. Solo después de revisar puede exportarse un CSV local o seguirse la ruta opcional INC. El módulo INC existe, pero no se ha validado una integración institucional real. Consulta la [arquitectura y trazabilidad](ARCHITECTURE.md#trazabilidad-y-acceso-a-evidencias).
 
 Consulta la [arquitectura y los contratos](ARCHITECTURE.md) y el [índice de documentación técnica](docs/README.md).
 
@@ -57,9 +72,17 @@ CU04_OLLAMA_TIMEOUT=240 just web-lotes
 
 Abre `http://127.0.0.1:8000`, selecciona el modelo Ollama local en Ajustes y guarda. Para una prueba rápida, carga [`01_informe_alta_ficticio.pdf`](examples/clinical-demo/01_informe_alta_ficticio.pdf) y pega [`03_nota_ficticia.txt`](examples/clinical-demo/03_nota_ficticia.txt). Declara un paciente, selecciona dos o tres campos disponibles, ejecuta la extracción, consulta la evidencia en el original, revisa las propuestas y exporta el CSV revisado. El modelo puede abstenerse. Consulta la [guía completa del MVP híbrido](frontend/README.md#demostración-del-mvp-híbrido).
 
-Para recorrer OCR, añade [`02_seguimiento_oncologia_escaneado_ficticio.pdf`](examples/clinical-demo/02_seguimiento_oncologia_escaneado_ficticio.pdf). Es un escaneo rasterizado sin capa de texto y requiere recursos OCR instalados localmente. El README de los ejemplos incluye una referencia manual para los documentos ficticios; no son salidas del modelo ni un conjunto de evaluación.
+Para una prueba rápida, selecciona **Código OpenLis (2)**, **Sexo (39)** y **Edad diagnóstico (308)**. Los tres campos están disponibles en la configuración diagnóstica incluida y tienen valores de referencia en el README de la colección ficticia. Carga [`01_informe_alta_ficticio.pdf`](examples/clinical-demo/01_informe_alta_ficticio.pdf) y pega [`03_nota_ficticia.txt`](examples/clinical-demo/03_nota_ficticia.txt). Esos valores son referencias manuales, no salidas del modelo ni un conjunto de evaluación. Para recorrer OCR, añade [`02_seguimiento_oncologia_escaneado_ficticio.pdf`](examples/clinical-demo/02_seguimiento_oncologia_escaneado_ficticio.pdf). Es un escaneo rasterizado sin capa de texto y requiere recursos OCR instalados localmente.
 
 `just demo-coleccion` es una simulación determinista con un doble de pruebas; no ofrece una respuesta real del LLM. Ejecuta `just check` para las comprobaciones existentes del proyecto.
+
+## Comparativas experimentales
+
+Las gráficas representan los mismos resultados agregados históricos de la tabla; no son experimentos nuevos. La comparación OCR usa 11 páginas de un paciente y 41 recortes de texto. La comparación de extracción usa los mismos 11 documentos y 3 campos, con referencias incompletas. Estas muestras pequeñas no demuestran validez clínica ni rendimiento general.
+
+![Comparación histórica de tasa de error de caracteres: Tesseract y PP-OCRv6 small](docs/assets/ocr-cer-comparison.svg)
+
+![Comparación histórica de F1 de extracción: OCR más LLM y VLM](docs/assets/model-f1-comparison.svg)
 
 ## Experimentos históricos
 
@@ -79,10 +102,10 @@ Las evaluaciones tuvieron muestras pequeñas, referencias incompletas y dificult
 
 La colección de `examples/clinical-demo/` se redactó desde cero y se autorizó para publicación. La aplicación está diseñada para funcionar localmente; la guía de Ollama desactiva la inferencia en la nube, pero esto no constituye una garantía absoluta de privacidad. Cada usuario debe verificar el endpoint local, la configuración, los recursos OCR y el tratamiento de los archivos de entrada y salida. VIDIS no se conecta a IANUS ni a una instancia institucional real de REDCap.
 
-Ceres confirmó la publicación del código fuente, la arquitectura, el diccionario de variables REDCap y los resultados experimentales agregados. El equipo posee los derechos de explotación del proyecto. Se excluyen documentos clínicos reales, evidencia individual, capturas, vídeo histórico y la presentación pendiente de autorización. El [informe de privacidad y publicación](docs/PORTFOLIO_PRIVACY.md) y el inventario de archivos describen esta distribución con historial limpio.
+Ceres confirmó la publicación del código fuente, la arquitectura, el diccionario de variables REDCap y los resultados experimentales agregados. El equipo posee los derechos de explotación del proyecto. Se excluyen documentos clínicos reales, evidencia individual, capturas, vídeo histórico y la presentación pendiente de autorización. El [informe de privacidad y publicación](docs/PORTFOLIO_PRIVACY.md) y el [inventario de archivos](docs/PUBLICATION_INVENTORY.md) describen esta distribución con historial limpio, preparada desde el [repositorio académico original](https://github.com/lucasmtnz23/cu04-extraccion-clinica).
 
 ## Equipo
 
-**Lucas Andrea Martínez Calveiro · Martín Rodríguez Penedo · Santiago Pereira Olmeda · Carlos Rodríguez Pérez** — autores del proyecto, con la misma relevancia.
+**[Lucas Andrea Martínez Calveiro](https://github.com/lucasmtnz23) · [Martín Rodríguez Penedo](https://github.com/marrtinpenedo) · [Santiago Pereira Olmeda](https://github.com/santipereeira) · [Carlos Rodríguez Pérez](https://github.com/carlosrodriguezperez)** — autores del proyecto, con la misma relevancia.
 
 Proyecto académico del Grado en Inteligencia Artificial de la USC, en el contexto de un caso de uso de IDIS-FPGMX. Esta atribución no implica que los autores sean empleados de IDIS ni que la aplicación esté validada para uso clínico.

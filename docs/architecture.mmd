@@ -1,0 +1,18 @@
+flowchart TB
+    DOC["DOC · Read PDFs and notes; validate files, extract text/OCR, keep provenance"]
+    CLI["CLI · Extract candidate values and search coverage with local rules or Ollama"]
+    RCP["RCP · Map candidates to REDCap fields, validate and preserve evidence links"]
+    REV["REV · Required human review of proposals against the source"]
+    CSV["Local CSV export of reviewed values"]
+    INC["Optional INC · Possible institutional incorporation"]
+    VAR["Selected clinical variables"]
+    CAT["Field definitions and rules"]
+
+    DOC -->|"Document contract: blocks, page or text locations, coverage and incidents"| CLI
+    VAR --> CLI
+    CLI -->|"Clinical contract: candidates, search coverage, evidence references"| RCP
+    CAT --> RCP
+    DOC -.->|"Resolve evidence in original source"| RCP
+    RCP -->|"Preparation contract: mapped values, validation state, pending reasons"| REV
+    REV -->|"After review"| CSV
+    REV -->|"Optional route after review; live integration unvalidated"| INC

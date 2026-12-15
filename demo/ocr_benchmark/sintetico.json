@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "dataset": "sintetico",
+  "dpi": 300,
+  "cpu_threads": 4,
+  "tesseract": {"languages": "spa+glg+fra+eng", "page_psm": 3, "region_psm": 6},
+  "documents": [
+    {"id": "digital", "file": "digital.pdf", "kind": "digital", "pages": [1]},
+    {"id": "escaneo", "file": "escaneo.pdf", "kind": "impreso", "pages": [1]},
+    {"id": "formulario", "file": "formulario.pdf", "kind": "formulario", "pages": [1]},
+    {"id": "tabla", "file": "tabla.pdf", "kind": "tabla", "pages": [1]},
+    {"id": "mixto", "file": "mixto.pdf", "kind": "mixto", "pages": [1]}
+  ]
+}

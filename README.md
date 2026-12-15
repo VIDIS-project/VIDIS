@@ -1,5 +1,7 @@
 # VIDIS — Clinical information extraction for research
 
+[Español](README.es.md) · English
+
 VIDIS (CU-04) helps researchers turn clinical documents into structured study data. The local application ingests PDFs and notes for one declared patient, proposes values with source evidence, maps candidates to a REDCap variable catalogue, and supports human review before local CSV export.
 
 **Academic project · BSc in Artificial Intelligence, University of Santiago de Compostela · IDIS-FPGMX use case.** VIDIS is a research prototype, not a clinically validated product or institutional deployment.
@@ -14,6 +16,19 @@ VIDIS (CU-04) helps researchers turn clinical documents into structured study da
 - Local CSV export of reviewed research data.
 - Existing Python backend, React/TypeScript frontend, tests and locked dependencies.
 
+## Technology
+
+| Technology | Use in this repository |
+|---|---|
+| Python, FastAPI, Pydantic | Backend, local API and validated contracts. |
+| PyMuPDF | Digital PDF text and document handling. |
+| PaddleOCR, Tesseract | Optional local OCR paths; OCR engines and weights must be installed separately. |
+| Ollama | Optional local LLM over the local HTTP endpoint; no cloud inference is required by the app. |
+| React, TypeScript, Vite | Browser application and production build. |
+| Bun | Locked frontend dependency installation and scripts. |
+| uv | Locked Python environment and dependencies. |
+| Vitest, pytest | Frontend tests use Vitest. Python tests use `unittest`; pytest is not used by this repository. |
+
 ## Architecture
 
 ```mermaid
@@ -26,10 +41,10 @@ flowchart TB
     DOC -.->|"Resolve evidence in original"| RCP
     RCP -->|"Prepared fields and unresolved reasons"| REV["REV · Human review<br/>inspect source and decide"]
     REV --> CSV["Reviewed local CSV"]
-    RCP -.->|"INC module exists; live institutional integration unvalidated"| INC["INC · Institutional incorporation"]
+    REV -->|"After human review"| INC["Optional INC · Institutional incorporation"]
 ```
 
-DOC supplies source blocks and provenance. CLI returns candidate values, search coverage and evidence references; it does not make the final study decision. RCP maps candidates using the selected catalogue and preserves their source links. A reviewer inspects the original and accepts, corrects, rejects or leaves each proposal pending. CSV export follows review. The INC module exists, but live institutional integration has not been validated.
+DOC supplies source blocks and provenance under the [document contract](src/cu04/contracts/documental.py). CLI returns candidate values, search coverage and evidence references under the [clinical contract](src/cu04/contracts/clinico.py); it does not make the final study decision. RCP maps candidates using the selected catalogue and preserves the evidence chain under the [preparation contract](src/cu04/contracts/preparacion.py). A reviewer inspects the original and accepts, corrects, rejects or leaves each proposal pending. Only after review can the user export a local CSV or proceed to the optional INC path. The INC module exists, but live institutional integration has not been validated. See [architecture and contracts](ARCHITECTURE.md#trazabilidad-y-acceso-a-evidencias).
 
 See the [architecture and contracts](ARCHITECTURE.md) and [technical documentation index](docs/README.md).
 
@@ -57,9 +72,17 @@ CU04_OLLAMA_TIMEOUT=240 just web-lotes
 
 Open `http://127.0.0.1:8000`, select the local Ollama model in Settings and save. For a quick tour, upload [`01_informe_alta_ficticio.pdf`](examples/clinical-demo/01_informe_alta_ficticio.pdf) and paste [`03_nota_ficticia.txt`](examples/clinical-demo/03_nota_ficticia.txt). Declare one patient, select two or three available fields, run extraction, inspect the evidence in the original, review the proposals and export the reviewed CSV. The model may abstain. See the [complete hybrid MVP guide](frontend/README.md#demostración-del-mvp-híbrido).
 
-For the OCR route, also upload [`02_seguimiento_oncologia_escaneado_ficticio.pdf`](examples/clinical-demo/02_seguimiento_oncologia_escaneado_ficticio.pdf). It is a raster scan without a text layer and requires the OCR resources installed locally. The examples’ README gives a manual reference for the fictional documents; those values are not model outputs or an evaluation set.
+For a quick check, choose **Código OpenLis (2)**, **Sexo (39)** and **Edad diagnóstico (308)**. These fields are present in the included diagnostic configuration and have reference values in the fictional collection README. Upload [`01_informe_alta_ficticio.pdf`](examples/clinical-demo/01_informe_alta_ficticio.pdf) and paste [`03_nota_ficticia.txt`](examples/clinical-demo/03_nota_ficticia.txt). These values are manual references, not model outputs or an evaluation set. For the OCR route, also upload [`02_seguimiento_oncologia_escaneado_ficticio.pdf`](examples/clinical-demo/02_seguimiento_oncologia_escaneado_ficticio.pdf). It is a raster scan without a text layer and requires OCR resources installed locally.
 
 `just demo-coleccion` is a deterministic simulation using a test double; it does not provide a real LLM response. Run `just check` for the project’s existing checks.
+
+## Experimental comparisons
+
+The charts visualize the same historical aggregate results shown below; they do not represent new experiments. The OCR comparison uses 11 pages from one patient and 41 text crops. The extraction comparison uses the same 11 documents and 3 fields; its references are incomplete. These small samples do not establish clinical validity or broad performance.
+
+![Historical character error rate comparison: Tesseract and PP-OCRv6 small](docs/assets/ocr-cer-comparison.svg)
+
+![Historical extraction F1 comparison: OCR plus LLM and VLM](docs/assets/model-f1-comparison.svg)
 
 ## Historical experiments
 
@@ -79,10 +102,10 @@ The evaluations had small samples, incomplete references and difficulties with h
 
 The `examples/clinical-demo/` collection was written from scratch and authorized for publication. The app is designed to run locally; the documented Ollama workflow disables cloud inference, but this is not an absolute privacy guarantee. Operators should verify their local endpoint, settings, OCR resources, and handling of input and exported files. VIDIS is not connected to IANUS or a live institutional REDCap instance.
 
-Publication of the source code, architecture, REDCap variable dictionary and aggregated experimental results has been confirmed by Ceres. The team holds the project exploitation rights. Real clinical source documents, individual evidence, screenshots, historical video and the uncleared presentation are excluded. The [privacy and publication report](docs/PORTFOLIO_PRIVACY.md) and file inventory describe this clean-history distribution.
+Publication of the source code, architecture, REDCap variable dictionary and aggregated experimental results has been confirmed by Ceres. The team holds the project exploitation rights. Real clinical source documents, individual evidence, screenshots, historical video and the uncleared presentation are excluded. The [privacy and publication report](docs/PORTFOLIO_PRIVACY.md) and [file inventory](docs/PUBLICATION_INVENTORY.md) describe this clean-history distribution, prepared from the [original academic repository](https://github.com/lucasmtnz23/cu04-extraccion-clinica).
 
 ## Team
 
-**Lucas Andrea Martínez Calveiro · Martín Rodríguez Penedo · Santiago Pereira Olmeda · Carlos Rodríguez Pérez** — project authors, with equal attribution.
+**[Lucas Andrea Martínez Calveiro](https://github.com/lucasmtnz23) · [Martín Rodríguez Penedo](https://github.com/marrtinpenedo) · [Santiago Pereira Olmeda](https://github.com/santipereeira) · [Carlos Rodríguez Pérez](https://github.com/carlosrodriguezperez)** — project authors, with equal attribution.
 
 Academic project developed for the BSc in Artificial Intelligence at USC in the context of an IDIS-FPGMX use case. This attribution does not imply employment by IDIS or clinical validation of the application.

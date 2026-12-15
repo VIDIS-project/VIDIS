@@ -1,0 +1,1319 @@
+{
+  "exchange": [
+    {
+      "case": "result",
+      "method": "GET",
+      "path": "/api/executions/run-sintetico/result",
+      "status": 200,
+      "request": null,
+      "response": {
+        "documents": [
+          {
+            "id": "D1",
+            "filename": "sintetico.pdf",
+            "pdfUrl": "/api/executions/run-sintetico/documents/D1"
+          }
+        ],
+        "fields": [
+          {
+            "id": "material_presente",
+            "row": null,
+            "label": "Material presente",
+            "value": 1,
+            "displayValue": "Sí",
+            "clinicalState": "respaldado",
+            "preparationState": "validado",
+            "incorporationState": "proponible",
+            "reviewState": "pendiente",
+            "evidence": [
+              {
+                "documento_id": "D1",
+                "archivo": "sintetico.pdf",
+                "pagina": 1,
+                "bloque_id": "B1",
+                "fragmento": "Material sintético presente: sí."
+              }
+            ],
+            "reason": null,
+            "visibility": null,
+            "editor": {
+              "kind": "yesno",
+              "options": {
+                "0": "No",
+                "1": "Sí"
+              },
+              "absenceCodes": [],
+              "unit": null,
+              "minimum": null,
+              "maximum": null,
+              "precision": null,
+              "maxLength": null
+            },
+            "options": null,
+            "clinicalResults": [
+              {
+                "resultId": "C_material_presente",
+                "variableId": "material_presente",
+                "definitionRef": "sintetico/material_presente",
+                "evaluation": "evaluada",
+                "state": "respaldado",
+                "temporalScope": null,
+                "temporalSelectionPending": false,
+                "reason": null,
+                "coverage": {
+                  "documentIds": [
+                    "D1"
+                  ],
+                  "outcome": "terminada",
+                  "issues": []
+                },
+                "mentions": [
+                  {
+                    "mentionId": "M1",
+                    "role": "candidato",
+                    "polarity": "afirmada",
+                    "subject": "paciente",
+                    "value": {
+                      "kind": "text",
+                      "value": "Sí"
+                    },
+                    "unit": null,
+                    "temporality": null,
+                    "factDate": null,
+                    "evidence": [
+                      {
+                        "documento_id": "D1",
+                        "archivo": "sintetico.pdf",
+                        "pagina": 1,
+                        "bloque_id": "B1",
+                        "fragmento": "Material sintético presente: sí.",
+                        "supports": [
+                          "mencion"
+                        ],
+                        "documentDate": null
+                      }
+                    ]
+                  }
+                ],
+                "relations": []
+              }
+            ]
+          },
+          {
+            "id": "usos_material",
+            "row": null,
+            "label": "Usos del material",
+            "value": [
+              2
+            ],
+            "displayValue": "Registro",
+            "clinicalState": "respaldado",
+            "preparationState": "validado",
+            "incorporationState": "proponible",
+            "reviewState": "pendiente",
+            "evidence": [
+              {
+                "documento_id": "D1",
+                "archivo": "sintetico.pdf",
+                "pagina": 1,
+                "bloque_id": "B2",
+                "fragmento": "Uso del material sintético para registro."
+              },
+              {
+                "documento_id": "D1",
+                "archivo": "sintetico.pdf",
+                "pagina": 1,
+                "bloque_id": "B3",
+                "fragmento": "Se descarta el uso del material sintético para revisión."
+              }
+            ],
+            "reason": null,
+            "visibility": "cumplida: '1' = '1' es verdadero",
+            "editor": {
+              "kind": "checkbox",
+              "options": {
+                "2": "Registro",
+                "6": "Revisión",
+                "8": "Archivo"
+              },
+              "absenceCodes": [],
+              "unit": null,
+              "minimum": null,
+              "maximum": null,
+              "precision": null,
+              "maxLength": null
+            },
+            "options": [
+              {
+                "code": "2",
+                "label": "Registro",
+                "state": "marcada"
+              },
+              {
+                "code": "6",
+                "label": "Revisión",
+                "state": "no_marcada"
+              },
+              {
+                "code": "8",
+                "label": "Archivo",
+                "state": "indeterminada"
+              }
+            ],
+            "clinicalResults": [
+              {
+                "resultId": "C_usos_material",
+                "variableId": "usos_material",
+                "definitionRef": "sintetico/usos_material",
+                "evaluation": "evaluada",
+                "state": "respaldado",
+                "temporalScope": null,
+                "temporalSelectionPending": false,
+                "reason": null,
+                "coverage": {
+                  "documentIds": [
+                    "D1"
+                  ],
+                  "outcome": "terminada",
+                  "issues": []
+                },
+                "mentions": [
+                  {
+                    "mentionId": "M1",
+                    "role": "candidato",
+                    "polarity": "afirmada",
+                    "subject": "paciente",
+                    "value": {
+                      "kind": "text",
+                      "value": "Registro"
+                    },
+                    "unit": null,
+                    "temporality": null,
+                    "factDate": null,
+                    "evidence": [
+                      {
+                        "documento_id": "D1",
+                        "archivo": "sintetico.pdf",
+                        "pagina": 1,
+                        "bloque_id": "B2",
+                        "fragmento": "Uso del material sintético para registro.",
+                        "supports": [
+                          "mencion"
+                        ],
+                        "documentDate": null
+                      }
+                    ]
+                  },
+                  {
+                    "mentionId": "M2",
+                    "role": "candidato",
+                    "polarity": "negada",
+                    "subject": "paciente",
+                    "value": {
+                      "kind": "text",
+                      "value": "Revisión"
+                    },
+                    "unit": null,
+                    "temporality": null,
+                    "factDate": null,
+                    "evidence": [
+                      {
+                        "documento_id": "D1",
+                        "archivo": "sintetico.pdf",
+                        "pagina": 1,
+                        "bloque_id": "B3",
+                        "fragmento": "Se descarta el uso del material sintético para revisión.",
+                        "supports": [
+                          "mencion"
+                        ],
+                        "documentDate": null
+                      }
+                    ]
+                  }
+                ],
+                "relations": []
+              }
+            ]
+          },
+          {
+            "id": "fecha_hito",
+            "row": null,
+            "label": "Fecha del hito",
+            "value": null,
+            "displayValue": null,
+            "clinicalState": "respaldado",
+            "preparationState": "pendiente",
+            "incorporationState": "pendiente",
+            "reviewState": "pendiente",
+            "evidence": [
+              {
+                "documento_id": "D1",
+                "archivo": "sintetico.pdf",
+                "pagina": 1,
+                "bloque_id": "B4",
+                "fragmento": "Hito sintético documentado el 12/05/2024."
+              },
+              {
+                "documento_id": "D1",
+                "archivo": "sintetico.pdf",
+                "pagina": 1,
+                "bloque_id": "B5",
+                "fragmento": "Otro hito sintético documentado el 15/06/2024."
+              }
+            ],
+            "reason": "Selección temporal pendiente.",
+            "visibility": null,
+            "editor": {
+              "kind": "date_dmy",
+              "options": null,
+              "absenceCodes": [],
+              "unit": null,
+              "minimum": null,
+              "maximum": null,
+              "precision": null,
+              "maxLength": null
+            },
+            "options": null,
+            "clinicalResults": [
+              {
+                "resultId": "C_fecha_hito",
+                "variableId": "fecha_hito",
+                "definitionRef": "sintetico/fecha_hito",
+                "evaluation": "evaluada",
+                "state": "respaldado",
+                "temporalScope": null,
+                "temporalSelectionPending": true,
+                "reason": "Selección temporal pendiente.",
+                "coverage": {
+                  "documentIds": [
+                    "D1"
+                  ],
+                  "outcome": "terminada",
+                  "issues": []
+                },
+                "mentions": [
+                  {
+                    "mentionId": "M1",
+                    "role": "candidato",
+                    "polarity": "afirmada",
+                    "subject": "paciente",
+                    "value": {
+                      "kind": "text",
+                      "value": "12/05/2024"
+                    },
+                    "unit": null,
+                    "temporality": null,
+                    "factDate": {
+                      "expression": "2024-05-12",
+                      "precision": "dia"
+                    },
+                    "evidence": [
+                      {
+                        "documento_id": "D1",
+                        "archivo": "sintetico.pdf",
+                        "pagina": 1,
+                        "bloque_id": "B4",
+                        "fragmento": "Hito sintético documentado el 12/05/2024.",
+                        "supports": [
+                          "mencion",
+                          "fecha_hecho"
+                        ],
+                        "documentDate": null
+                      }
+                    ]
+                  },
+                  {
+                    "mentionId": "M2",
+                    "role": "candidato",
+                    "polarity": "afirmada",
+                    "subject": "paciente",
+                    "value": {
+                      "kind": "text",
+                      "value": "15/06/2024"
+                    },
+                    "unit": null,
+                    "temporality": null,
+                    "factDate": {
+                      "expression": "2024-06-15",
+                      "precision": "dia"
+                    },
+                    "evidence": [
+                      {
+                        "documento_id": "D1",
+                        "archivo": "sintetico.pdf",
+                        "pagina": 1,
+                        "bloque_id": "B5",
+                        "fragmento": "Otro hito sintético documentado el 15/06/2024.",
+                        "supports": [
+                          "mencion",
+                          "fecha_hecho"
+                        ],
+                        "documentDate": null
+                      }
+                    ]
+                  }
+                ],
+                "relations": [
+                  {
+                    "firstMentionId": "M1",
+                    "secondMentionId": "M2",
+                    "kind": "hechos_distintos"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "issues": []
+      }
+    },
+    {
+      "case": "initial",
+      "method": "GET",
+      "path": "/api/executions/run-sintetico/review",
+      "status": 200,
+      "request": null,
+      "response": {
+        "schemaVersion": "1.0",
+        "executionId": "run-sintetico",
+        "version": 0,
+        "decisions": [],
+        "fields": [
+          {
+            "fieldId": "material_presente",
+            "state": "pending",
+            "validation": "validado",
+            "visibility": {
+              "state": "sin_condicion",
+              "description": null,
+              "condition": null
+            },
+            "incorporation": {
+              "state": "proponible",
+              "ruleRef": "sintetico/inc/material",
+              "additionalRule": "no_aplica",
+              "allowPartial": false,
+              "reason": "No aplica una regla adicional.",
+              "condition": null
+            },
+            "invalidation": null
+          },
+          {
+            "fieldId": "usos_material",
+            "state": "pending",
+            "validation": "validado",
+            "visibility": {
+              "state": "aplica",
+              "description": null,
+              "condition": {
+                "ruleRef": "sintetico/vis/usos",
+                "expression": "[material_presente] = '1'",
+                "state": "cumplida",
+                "reason": "El material está presente.",
+                "operands": [
+                  {
+                    "fieldId": "material_presente",
+                    "optionCode": null,
+                    "value": "1",
+                    "source": "automatica"
+                  }
+                ]
+              }
+            },
+            "incorporation": {
+              "state": "proponible",
+              "ruleRef": "sintetico/inc/usos",
+              "additionalRule": "condicional",
+              "allowPartial": true,
+              "reason": "La regla explícita se cumple.",
+              "condition": {
+                "ruleRef": "sintetico/inc/usos",
+                "expression": "[material_presente] = '1'",
+                "state": "cumplida",
+                "reason": "El material está presente.",
+                "operands": [
+                  {
+                    "fieldId": "material_presente",
+                    "optionCode": null,
+                    "value": "1",
+                    "source": "automatica"
+                  }
+                ]
+              }
+            },
+            "invalidation": null
+          },
+          {
+            "fieldId": "fecha_hito",
+            "state": "pending",
+            "validation": "sin_valor",
+            "visibility": {
+              "state": "sin_condicion",
+              "description": null,
+              "condition": null
+            },
+            "incorporation": {
+              "state": "pendiente",
+              "ruleRef": null,
+              "additionalRule": "ausente",
+              "allowPartial": false,
+              "reason": "Falta una regla de incorporación explícita.",
+              "condition": null
+            },
+            "invalidation": null
+          }
+        ],
+        "reviewedSet": {
+          "schemaVersion": "1.0",
+          "executionId": "run-sintetico",
+          "reviewVersion": 0,
+          "base": {
+            "documentDeliveryId": "E1",
+            "configurationRef": "fixture/revision-rcp2",
+            "dictionaryRef": "diccionario-sintetico",
+            "preparationVersion": "2.0"
+          },
+          "assignments": []
+        }
+      }
+    },
+    {
+      "case": "acceptPartial",
+      "method": "POST",
+      "path": "/api/executions/run-sintetico/review/commands",
+      "status": 200,
+      "request": {
+        "fieldId": "usos_material",
+        "expectedVersion": 0,
+        "kind": "accept"
+      },
+      "response": {
+        "changed": true,
+        "invalidatedFieldIds": [],
+        "review": {
+          "schemaVersion": "1.0",
+          "executionId": "run-sintetico",
+          "version": 1,
+          "decisions": [
+            {
+              "fieldId": "usos_material",
+              "kind": "accept",
+              "originalValue": {
+                "kind": "checkbox",
+                "options": {
+                  "2": "si",
+                  "6": "no",
+                  "8": "sin_determinar"
+                }
+              },
+              "value": {
+                "kind": "checkbox",
+                "options": {
+                  "2": "si",
+                  "6": "no",
+                  "8": "sin_determinar"
+                }
+              },
+              "displayValue": "Registro: Sí · Revisión: No · Archivo: Sin determinar",
+              "originalOrigins": [
+                {
+                  "resultId": "C_usos_material",
+                  "mentionId": "M1"
+                },
+                {
+                  "resultId": "C_usos_material",
+                  "mentionId": "M2"
+                }
+              ],
+              "source": "humana",
+              "actor": "revisor-sintetico",
+              "decidedAt": "2026-12-04T20:00:00Z",
+              "version": 1
+            }
+          ],
+          "fields": [
+            {
+              "fieldId": "material_presente",
+              "state": "pending",
+              "validation": "validado",
+              "visibility": {
+                "state": "sin_condicion",
+                "description": null,
+                "condition": null
+              },
+              "incorporation": {
+                "state": "proponible",
+                "ruleRef": "sintetico/inc/material",
+                "additionalRule": "no_aplica",
+                "allowPartial": false,
+                "reason": "No aplica una regla adicional.",
+                "condition": null
+              },
+              "invalidation": null
+            },
+            {
+              "fieldId": "usos_material",
+              "state": "accepted",
+              "validation": "validado",
+              "visibility": {
+                "state": "aplica",
+                "description": null,
+                "condition": {
+                  "ruleRef": "sintetico/vis/usos",
+                  "expression": "[material_presente] = '1'",
+                  "state": "cumplida",
+                  "reason": "El material está presente.",
+                  "operands": [
+                    {
+                      "fieldId": "material_presente",
+                      "optionCode": null,
+                      "value": "1",
+                      "source": "automatica"
+                    }
+                  ]
+                }
+              },
+              "incorporation": {
+                "state": "proponible",
+                "ruleRef": "sintetico/inc/usos",
+                "additionalRule": "condicional",
+                "allowPartial": true,
+                "reason": "La regla explícita se cumple.",
+                "condition": {
+                  "ruleRef": "sintetico/inc/usos",
+                  "expression": "[material_presente] = '1'",
+                  "state": "cumplida",
+                  "reason": "El material está presente.",
+                  "operands": [
+                    {
+                      "fieldId": "material_presente",
+                      "optionCode": null,
+                      "value": "1",
+                      "source": "automatica"
+                    }
+                  ]
+                }
+              },
+              "invalidation": null
+            },
+            {
+              "fieldId": "fecha_hito",
+              "state": "pending",
+              "validation": "sin_valor",
+              "visibility": {
+                "state": "sin_condicion",
+                "description": null,
+                "condition": null
+              },
+              "incorporation": {
+                "state": "pendiente",
+                "ruleRef": null,
+                "additionalRule": "ausente",
+                "allowPartial": false,
+                "reason": "Falta una regla de incorporación explícita.",
+                "condition": null
+              },
+              "invalidation": null
+            }
+          ],
+          "reviewedSet": {
+            "schemaVersion": "1.0",
+            "executionId": "run-sintetico",
+            "reviewVersion": 1,
+            "base": {
+              "documentDeliveryId": "E1",
+              "configurationRef": "fixture/revision-rcp2",
+              "dictionaryRef": "diccionario-sintetico",
+              "preparationVersion": "2.0"
+            },
+            "assignments": [
+              {
+                "fieldId": "usos_material",
+                "decisionVersion": 1,
+                "ruleRef": "sintetico/inc/usos",
+                "source": "automatica_aceptada",
+                "kind": "checkbox",
+                "options": [
+                  {
+                    "optionCode": "2",
+                    "value": 1,
+                    "origins": [
+                      {
+                        "resultId": "C_usos_material",
+                        "mentionId": "M1"
+                      }
+                    ]
+                  },
+                  {
+                    "optionCode": "6",
+                    "value": 0,
+                    "origins": [
+                      {
+                        "resultId": "C_usos_material",
+                        "mentionId": "M2"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "invalidDate",
+      "method": "POST",
+      "path": "/api/executions/run-sintetico/review/commands",
+      "status": 422,
+      "request": {
+        "fieldId": "fecha_hito",
+        "expectedVersion": 1,
+        "kind": "correct",
+        "value": {
+          "kind": "date_dmy",
+          "value": "31/02/2000"
+        }
+      },
+      "response": {
+        "detail": {
+          "code": "invalid_review_value",
+          "message": "Introduce una fecha de calendario válida."
+        }
+      }
+    },
+    {
+      "case": "staleVersion",
+      "method": "POST",
+      "path": "/api/executions/run-sintetico/review/commands",
+      "status": 409,
+      "request": {
+        "fieldId": "usos_material",
+        "expectedVersion": 0,
+        "kind": "undo"
+      },
+      "response": {
+        "detail": {
+          "code": "review_version_conflict",
+          "message": "La revisión ha cambiado.",
+          "currentVersion": 1
+        }
+      }
+    },
+    {
+      "case": "resync",
+      "method": "GET",
+      "path": "/api/executions/run-sintetico/review",
+      "status": 200,
+      "request": null,
+      "response": {
+        "schemaVersion": "1.0",
+        "executionId": "run-sintetico",
+        "version": 1,
+        "decisions": [
+          {
+            "fieldId": "usos_material",
+            "kind": "accept",
+            "originalValue": {
+              "kind": "checkbox",
+              "options": {
+                "2": "si",
+                "6": "no",
+                "8": "sin_determinar"
+              }
+            },
+            "value": {
+              "kind": "checkbox",
+              "options": {
+                "2": "si",
+                "6": "no",
+                "8": "sin_determinar"
+              }
+            },
+            "displayValue": "Registro: Sí · Revisión: No · Archivo: Sin determinar",
+            "originalOrigins": [
+              {
+                "resultId": "C_usos_material",
+                "mentionId": "M1"
+              },
+              {
+                "resultId": "C_usos_material",
+                "mentionId": "M2"
+              }
+            ],
+            "source": "humana",
+            "actor": "revisor-sintetico",
+            "decidedAt": "2026-12-04T20:00:00Z",
+            "version": 1
+          }
+        ],
+        "fields": [
+          {
+            "fieldId": "material_presente",
+            "state": "pending",
+            "validation": "validado",
+            "visibility": {
+              "state": "sin_condicion",
+              "description": null,
+              "condition": null
+            },
+            "incorporation": {
+              "state": "proponible",
+              "ruleRef": "sintetico/inc/material",
+              "additionalRule": "no_aplica",
+              "allowPartial": false,
+              "reason": "No aplica una regla adicional.",
+              "condition": null
+            },
+            "invalidation": null
+          },
+          {
+            "fieldId": "usos_material",
+            "state": "accepted",
+            "validation": "validado",
+            "visibility": {
+              "state": "aplica",
+              "description": null,
+              "condition": {
+                "ruleRef": "sintetico/vis/usos",
+                "expression": "[material_presente] = '1'",
+                "state": "cumplida",
+                "reason": "El material está presente.",
+                "operands": [
+                  {
+                    "fieldId": "material_presente",
+                    "optionCode": null,
+                    "value": "1",
+                    "source": "automatica"
+                  }
+                ]
+              }
+            },
+            "incorporation": {
+              "state": "proponible",
+              "ruleRef": "sintetico/inc/usos",
+              "additionalRule": "condicional",
+              "allowPartial": true,
+              "reason": "La regla explícita se cumple.",
+              "condition": {
+                "ruleRef": "sintetico/inc/usos",
+                "expression": "[material_presente] = '1'",
+                "state": "cumplida",
+                "reason": "El material está presente.",
+                "operands": [
+                  {
+                    "fieldId": "material_presente",
+                    "optionCode": null,
+                    "value": "1",
+                    "source": "automatica"
+                  }
+                ]
+              }
+            },
+            "invalidation": null
+          },
+          {
+            "fieldId": "fecha_hito",
+            "state": "pending",
+            "validation": "sin_valor",
+            "visibility": {
+              "state": "sin_condicion",
+              "description": null,
+              "condition": null
+            },
+            "incorporation": {
+              "state": "pendiente",
+              "ruleRef": null,
+              "additionalRule": "ausente",
+              "allowPartial": false,
+              "reason": "Falta una regla de incorporación explícita.",
+              "condition": null
+            },
+            "invalidation": null
+          }
+        ],
+        "reviewedSet": {
+          "schemaVersion": "1.0",
+          "executionId": "run-sintetico",
+          "reviewVersion": 1,
+          "base": {
+            "documentDeliveryId": "E1",
+            "configurationRef": "fixture/revision-rcp2",
+            "dictionaryRef": "diccionario-sintetico",
+            "preparationVersion": "2.0"
+          },
+          "assignments": [
+            {
+              "fieldId": "usos_material",
+              "decisionVersion": 1,
+              "ruleRef": "sintetico/inc/usos",
+              "source": "automatica_aceptada",
+              "kind": "checkbox",
+              "options": [
+                {
+                  "optionCode": "2",
+                  "value": 1,
+                  "origins": [
+                    {
+                      "resultId": "C_usos_material",
+                      "mentionId": "M1"
+                    }
+                  ]
+                },
+                {
+                  "optionCode": "6",
+                  "value": 0,
+                  "origins": [
+                    {
+                      "resultId": "C_usos_material",
+                      "mentionId": "M2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "invalidateDependent",
+      "method": "POST",
+      "path": "/api/executions/run-sintetico/review/commands",
+      "status": 200,
+      "request": {
+        "fieldId": "material_presente",
+        "expectedVersion": 1,
+        "kind": "correct",
+        "value": {
+          "kind": "code",
+          "value": "0"
+        }
+      },
+      "response": {
+        "changed": true,
+        "invalidatedFieldIds": [
+          "usos_material"
+        ],
+        "review": {
+          "schemaVersion": "1.0",
+          "executionId": "run-sintetico",
+          "version": 2,
+          "decisions": [
+            {
+              "fieldId": "material_presente",
+              "kind": "correct",
+              "originalValue": {
+                "kind": "code",
+                "value": "1"
+              },
+              "value": {
+                "kind": "code",
+                "value": "0"
+              },
+              "displayValue": "No",
+              "originalOrigins": [
+                {
+                  "resultId": "C_material_presente",
+                  "mentionId": "M1"
+                }
+              ],
+              "source": "humana",
+              "actor": "revisor-sintetico",
+              "decidedAt": "2026-12-04T20:01:00Z",
+              "version": 2
+            }
+          ],
+          "fields": [
+            {
+              "fieldId": "material_presente",
+              "state": "corrected",
+              "validation": "validado",
+              "visibility": {
+                "state": "sin_condicion",
+                "description": null,
+                "condition": null
+              },
+              "incorporation": {
+                "state": "proponible",
+                "ruleRef": "sintetico/inc/material",
+                "additionalRule": "no_aplica",
+                "allowPartial": false,
+                "reason": "No aplica una regla adicional.",
+                "condition": null
+              },
+              "invalidation": null
+            },
+            {
+              "fieldId": "usos_material",
+              "state": "pending",
+              "validation": "sin_valor",
+              "visibility": {
+                "state": "no_aplica",
+                "description": null,
+                "condition": {
+                  "ruleRef": "sintetico/vis/usos",
+                  "expression": "[material_presente] = '1'",
+                  "state": "incumplida",
+                  "reason": "El material no está presente.",
+                  "operands": [
+                    {
+                      "fieldId": "material_presente",
+                      "optionCode": null,
+                      "value": "0",
+                      "source": "humana"
+                    }
+                  ]
+                }
+              },
+              "incorporation": {
+                "state": "excluida",
+                "ruleRef": "sintetico/inc/usos",
+                "additionalRule": "condicional",
+                "allowPartial": true,
+                "reason": "La regla explícita se incumple.",
+                "condition": {
+                  "ruleRef": "sintetico/inc/usos",
+                  "expression": "[material_presente] = '1'",
+                  "state": "incumplida",
+                  "reason": "El material no está presente.",
+                  "operands": [
+                    {
+                      "fieldId": "material_presente",
+                      "optionCode": null,
+                      "value": "0",
+                      "source": "humana"
+                    }
+                  ]
+                }
+              },
+              "invalidation": {
+                "atVersion": 2,
+                "causedByFieldId": "material_presente",
+                "previousDecision": {
+                  "fieldId": "usos_material",
+                  "kind": "accept",
+                  "originalValue": {
+                    "kind": "checkbox",
+                    "options": {
+                      "2": "si",
+                      "6": "no",
+                      "8": "sin_determinar"
+                    }
+                  },
+                  "value": {
+                    "kind": "checkbox",
+                    "options": {
+                      "2": "si",
+                      "6": "no",
+                      "8": "sin_determinar"
+                    }
+                  },
+                  "displayValue": "Registro: Sí · Revisión: No · Archivo: Sin determinar",
+                  "originalOrigins": [
+                    {
+                      "resultId": "C_usos_material",
+                      "mentionId": "M1"
+                    },
+                    {
+                      "resultId": "C_usos_material",
+                      "mentionId": "M2"
+                    }
+                  ],
+                  "source": "humana",
+                  "actor": "revisor-sintetico",
+                  "decidedAt": "2026-12-04T20:00:00Z",
+                  "version": 1
+                }
+              }
+            },
+            {
+              "fieldId": "fecha_hito",
+              "state": "pending",
+              "validation": "sin_valor",
+              "visibility": {
+                "state": "sin_condicion",
+                "description": null,
+                "condition": null
+              },
+              "incorporation": {
+                "state": "pendiente",
+                "ruleRef": null,
+                "additionalRule": "ausente",
+                "allowPartial": false,
+                "reason": "Falta una regla de incorporación explícita.",
+                "condition": null
+              },
+              "invalidation": null
+            }
+          ],
+          "reviewedSet": {
+            "schemaVersion": "1.0",
+            "executionId": "run-sintetico",
+            "reviewVersion": 2,
+            "base": {
+              "documentDeliveryId": "E1",
+              "configurationRef": "fixture/revision-rcp2",
+              "dictionaryRef": "diccionario-sintetico",
+              "preparationVersion": "2.0"
+            },
+            "assignments": [
+              {
+                "fieldId": "material_presente",
+                "decisionVersion": 2,
+                "ruleRef": "sintetico/inc/material",
+                "source": "humana",
+                "kind": "scalar",
+                "value": {
+                  "kind": "code",
+                  "value": "0"
+                },
+                "origins": []
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "repeatCorrection",
+      "method": "POST",
+      "path": "/api/executions/run-sintetico/review/commands",
+      "status": 200,
+      "request": {
+        "fieldId": "material_presente",
+        "expectedVersion": 2,
+        "kind": "correct",
+        "value": {
+          "kind": "code",
+          "value": "0"
+        }
+      },
+      "response": {
+        "changed": false,
+        "invalidatedFieldIds": [],
+        "review": {
+          "schemaVersion": "1.0",
+          "executionId": "run-sintetico",
+          "version": 2,
+          "decisions": [
+            {
+              "fieldId": "material_presente",
+              "kind": "correct",
+              "originalValue": {
+                "kind": "code",
+                "value": "1"
+              },
+              "value": {
+                "kind": "code",
+                "value": "0"
+              },
+              "displayValue": "No",
+              "originalOrigins": [
+                {
+                  "resultId": "C_material_presente",
+                  "mentionId": "M1"
+                }
+              ],
+              "source": "humana",
+              "actor": "revisor-sintetico",
+              "decidedAt": "2026-12-04T20:01:00Z",
+              "version": 2
+            }
+          ],
+          "fields": [
+            {
+              "fieldId": "material_presente",
+              "state": "corrected",
+              "validation": "validado",
+              "visibility": {
+                "state": "sin_condicion",
+                "description": null,
+                "condition": null
+              },
+              "incorporation": {
+                "state": "proponible",
+                "ruleRef": "sintetico/inc/material",
+                "additionalRule": "no_aplica",
+                "allowPartial": false,
+                "reason": "No aplica una regla adicional.",
+                "condition": null
+              },
+              "invalidation": null
+            },
+            {
+              "fieldId": "usos_material",
+              "state": "pending",
+              "validation": "sin_valor",
+              "visibility": {
+                "state": "no_aplica",
+                "description": null,
+                "condition": {
+                  "ruleRef": "sintetico/vis/usos",
+                  "expression": "[material_presente] = '1'",
+                  "state": "incumplida",
+                  "reason": "El material no está presente.",
+                  "operands": [
+                    {
+                      "fieldId": "material_presente",
+                      "optionCode": null,
+                      "value": "0",
+                      "source": "humana"
+                    }
+                  ]
+                }
+              },
+              "incorporation": {
+                "state": "excluida",
+                "ruleRef": "sintetico/inc/usos",
+                "additionalRule": "condicional",
+                "allowPartial": true,
+                "reason": "La regla explícita se incumple.",
+                "condition": {
+                  "ruleRef": "sintetico/inc/usos",
+                  "expression": "[material_presente] = '1'",
+                  "state": "incumplida",
+                  "reason": "El material no está presente.",
+                  "operands": [
+                    {
+                      "fieldId": "material_presente",
+                      "optionCode": null,
+                      "value": "0",
+                      "source": "humana"
+                    }
+                  ]
+                }
+              },
+              "invalidation": {
+                "atVersion": 2,
+                "causedByFieldId": "material_presente",
+                "previousDecision": {
+                  "fieldId": "usos_material",
+                  "kind": "accept",
+                  "originalValue": {
+                    "kind": "checkbox",
+                    "options": {
+                      "2": "si",
+                      "6": "no",
+                      "8": "sin_determinar"
+                    }
+                  },
+                  "value": {
+                    "kind": "checkbox",
+                    "options": {
+                      "2": "si",
+                      "6": "no",
+                      "8": "sin_determinar"
+                    }
+                  },
+                  "displayValue": "Registro: Sí · Revisión: No · Archivo: Sin determinar",
+                  "originalOrigins": [
+                    {
+                      "resultId": "C_usos_material",
+                      "mentionId": "M1"
+                    },
+                    {
+                      "resultId": "C_usos_material",
+                      "mentionId": "M2"
+                    }
+                  ],
+                  "source": "humana",
+                  "actor": "revisor-sintetico",
+                  "decidedAt": "2026-12-04T20:00:00Z",
+                  "version": 1
+                }
+              }
+            },
+            {
+              "fieldId": "fecha_hito",
+              "state": "pending",
+              "validation": "sin_valor",
+              "visibility": {
+                "state": "sin_condicion",
+                "description": null,
+                "condition": null
+              },
+              "incorporation": {
+                "state": "pendiente",
+                "ruleRef": null,
+                "additionalRule": "ausente",
+                "allowPartial": false,
+                "reason": "Falta una regla de incorporación explícita.",
+                "condition": null
+              },
+              "invalidation": null
+            }
+          ],
+          "reviewedSet": {
+            "schemaVersion": "1.0",
+            "executionId": "run-sintetico",
+            "reviewVersion": 2,
+            "base": {
+              "documentDeliveryId": "E1",
+              "configurationRef": "fixture/revision-rcp2",
+              "dictionaryRef": "diccionario-sintetico",
+              "preparationVersion": "2.0"
+            },
+            "assignments": [
+              {
+                "fieldId": "material_presente",
+                "decisionVersion": 2,
+                "ruleRef": "sintetico/inc/material",
+                "source": "humana",
+                "kind": "scalar",
+                "value": {
+                  "kind": "code",
+                  "value": "0"
+                },
+                "origins": []
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "deletedOrForeign",
+      "method": "GET",
+      "path": "/api/executions/run-sintetico/review",
+      "status": 404,
+      "request": null,
+      "response": {
+        "detail": {
+          "code": "not_found",
+          "message": "El recurso solicitado no está disponible."
+        }
+      }
+    },
+    {
+      "case": "expired",
+      "method": "GET",
+      "path": "/api/executions/run-sintetico/review",
+      "status": 401,
+      "request": null,
+      "response": {
+        "detail": {
+          "code": "session_expired",
+          "message": "La sesión no está disponible o ha caducado."
+        }
+      }
+    }
+  ],
+  "otherCommands": {
+    "leaveEmpty": {
+      "fieldId": "fecha_hito",
+      "expectedVersion": 2,
+      "kind": "leave_empty"
+    },
+    "reject": {
+      "fieldId": "fecha_hito",
+      "expectedVersion": 2,
+      "kind": "reject"
+    },
+    "undo": {
+      "fieldId": "material_presente",
+      "expectedVersion": 2,
+      "kind": "undo"
+    }
+  }
+}

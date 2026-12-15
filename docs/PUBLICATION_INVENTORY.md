@@ -1,29 +1,25 @@
 # Publication inventory
 
-This manifest enumerates the files included in the local clean-history VIDIS distribution. Paths are relative to the repository root. It excludes Git internals and generated caches. It should be regenerated if the distribution changes.
+This manifest enumerates the files included in the local clean-history VIDIS distribution. Paths are relative to the repository root. Git internals, ignored dependency folders, caches and build outputs are excluded. Regenerate after changing the distribution.
 
 ## Included scope
 
-- Complete application source: `src/` and `frontend/`.
-- REDCap lot configuration and variable catalogue: `config/`.
-- Automated test suite, fixtures and synthetic contract experiments: `tests/` and `experiments/`.
-- Locked runtime and frontend dependencies: `pyproject.toml`, `uv.lock`, `frontend/bun.lock`.
-- Architecture, specifications, technical decisions, bilingual READMEs and aggregate-only research summary.
-- Authorized fictitious clinical collection: `examples/clinical-demo/`.
-- Aggregate result JSON files only; no per-case `detalle.json` files.
+- Complete VIDIS application, local API, frontend, REDCap catalogue/configuration, tests and locked dependencies.
+- Technical documentation, contracts, bilingual READMEs and authorized aggregate historical results.
+- Fictional clinical demo collection, synthetic regression PDFs and the synthetic OCR fixture generator/config used by existing tests.
+- No row-level historical evaluation evidence or individual `detalle.json` results.
 
 ## Deliberately excluded source material
 
 - `vidis-demo.mp4` and `vidis-presentacion.pdf`.
 - `.agents/`, `.github/`, `AGENTS.md` and internal planning documents.
-- `docs/evaluaciones/`, `docs/benchmarks/`, `docs/fixtures/`, `docs/api-piloto-web.md`, `docs/api-revision-web.md`, `docs/recorrido-pdf-escaneado.md`, and individual lot/evaluation reports containing case-level evidence.
-- `cu04-*/detalle.json` per-case outputs.
-- `demo/` OCR evaluation inputs/annotations and its bundled research assets.
+- `docs/evaluaciones/`, `docs/benchmarks/`, individual lot/evaluation reports containing case-level evidence and `cu04-*/detalle.json`.
+- OCR benchmark source corpora, scanned inputs, reference annotations and bundled research assets. Only the explicitly synthetic fixture generator/config needed by tests is included.
 - The original Git history.
 
 ## Exact included file paths
 
-Total: **281** files.
+Total: **292** files.
 
 ```text
 .gitattributes
@@ -52,10 +48,21 @@ decisions/estrategia-lectura-pdf.md
 decisions/extraccion-clinica.md
 decisions/formato-intermedio.md
 decisions/integracion-redcap.md
+demo/ocr_benchmark/fixtures.py
+demo/ocr_benchmark/sintetico.json
+docs/ORIGINAL_REPOSITORY_AUDIT.md
 docs/PORTFOLIO_PRIVACY.md
+docs/PUBLICATION_INVENTORY.md
 docs/README.md
 docs/RESULTS_SUMMARY.md
+docs/THIRD_PARTY_NOTICES.md
+docs/VERIFICATION_REPORT.md
+docs/architecture.mmd
+docs/assets/Inter-OFL-1.1.txt
+docs/assets/model-f1-comparison.svg
+docs/assets/ocr-cer-comparison.svg
 docs/extension-lotes.md
+docs/fixtures/revision-http-examples.json
 docs/investigacion-ingesta-hibrida.md
 docs/investigacion-texto-pegado.md
 examples/clinical-demo/01_informe_alta_ficticio.pdf
@@ -156,6 +163,7 @@ frontend/tsconfig.json
 frontend/vite.config.ts
 justfile
 pyproject.toml
+scripts/generate_results_charts.py
 specs/exportacion-redcap.md
 specs/extraccion-datos-clinicos.md
 specs/incorporacion-redcap.md
@@ -306,5 +314,4 @@ tests/test_evaluador_visibilidad.py
 tests/test_ocr_benchmark.py
 tests/text_review_124.py
 uv.lock
-docs/PUBLICATION_INVENTORY.md
 ```

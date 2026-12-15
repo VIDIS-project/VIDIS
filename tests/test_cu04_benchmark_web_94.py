@@ -1,6 +1,5 @@
 import asyncio
 import json
-import re
 import subprocess
 import sys
 import tempfile
@@ -20,11 +19,13 @@ from tests.test_cu04_upload import pdf_sintetico
 
 
 class BenchmarkWeb94Test(unittest.IsolatedAsyncioTestCase):
-    def test_manifiesto_experimental_documentado_se_valida_sin_ollama(self):
-        guia = Path(__file__).resolve().parents[1] / "docs/benchmarks/164-catalogo-experimental.md"
-        datos = json.loads(re.search(r"```json\n(.*?)\n```", guia.read_text(encoding="utf-8"), re.S)[1])
+    def test_manifiesto_experimental_sintetico_se_valida_sin_ollama(self):
         raiz = Path(self.enterContext(tempfile.TemporaryDirectory()))
         (raiz / "sintetico.pdf").write_bytes(pdf_sintetico("Paciente mujer."))
+        # A minimal, fully synthetic manifest keeps this unit test independent
+        # from excluded historical case-level evaluation reports.
+        datos = {"version": 1, "casos": [{"id": "caso-sintetico", "pdfs": ["sintetico.pdf"],
+                  "referencia": {"sexo": {"positivos": [2]}}}]}
         manifiesto = raiz / "manifiesto.json"
         guardar_json(manifiesto, datos)
         args = ["--catalogo-experimental", "--manifiesto", str(manifiesto),
@@ -148,9 +149,9 @@ class BenchmarkWeb94Test(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(error.exception.code, 2)
             self.assertEqual(transporte.call_count, 2)
 
-    def test_manifiesto_sintetico_documentado_se_puede_seleccionar(self):
-        guia = Path(__file__).resolve().parents[1] / "docs/benchmarks/94-extraccion-clinica-asistida-automatizacion.md"
-        datos = json.loads(re.search(r"```json\n(.*?)\n```", guia.read_text(encoding="utf-8"), re.S)[1])
+    def test_manifiesto_sintetico_se_puede_seleccionar(self):
+        # Selection contract only: no historical evaluation report is needed.
+        datos = {"casos": [{"id": "caso-sintetico", "pdfs": ["sintetico.pdf"], "referencia": {}}]}
         [caso], campos = seleccion(datos["casos"], ("caso-sintetico",))
         self.assertEqual(campos, FIELDS)
         self.assertEqual(caso["pdfs"], ["sintetico.pdf"])
