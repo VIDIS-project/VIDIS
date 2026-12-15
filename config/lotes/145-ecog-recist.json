@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "dictionary_ref": "cu04/145/ecog-recist/v1",
+  "fields": [
+    {
+      "id": "ecog",
+      "variable_id": "ecog",
+      "kind": "radio",
+      "options": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5"
+      },
+      "rule_ref": "cu04/145/fila-341/O8",
+      "temporal_scope": "Valoración basal previa al tratamiento con fluoropirimidinas administrado para el tumor de interés"
+    },
+    {
+      "id": "recist",
+      "variable_id": "recist",
+      "kind": "dropdown",
+      "options": {
+        "1": "Complete response",
+        "2": "Partial response",
+        "3": "Stable disease",
+        "4": "Progressive disease"
+      },
+      "matches": {
+        "respuesta completa": 1,
+        "respuesta parcial": 2,
+        "enfermedad estable": 3,
+        "enfermedad progresiva": 4
+      },
+      "rule_ref": "cu04/145/fila-405/O12",
+      "temporal_scope": "Evaluación RECIST del episodio tratado con fluoropirimidinas administradas"
+    }
+  ],
+  "clinical": [
+    {
+      "id": "ecog",
+      "reference": "cu04/145/fila-341/definicion",
+      "label": "ECOG",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "temporal_scope": "Valoración basal previa al tratamiento con fluoropirimidinas administrado para el tumor de interés",
+      "clinical_scope": "Recuperar el grado ECOG explícito previo al tratamiento de interés del paciente. La valoración basal debe vincularse al tumor y episodio en el que se administraron fluoropirimidinas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI). Excluir una valoración posterior al inicio, de otro episodio, de otro sujeto o de un tratamiento solo previsto. No elegir por fecha del informe, por el peor grado ni por el valor más reciente. No deducir el ECOG de síntomas, autonomía, otra escala o un rango ambiguo. Si hay varias valoraciones previas sin vínculo inequívoco con el inicio, abstenerse.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques que acrediten el grado ECOG basal y su vínculo con el inicio del tratamiento administrado para el tumor del paciente. Conservar en el original los calificadores que distinguen una determinación de una sospecha."
+    },
+    {
+      "id": "recist",
+      "reference": "cu04/145/fila-405/definicion",
+      "label": "Recist",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "temporal_scope": "Evaluación RECIST del episodio tratado con fluoropirimidinas administradas",
+      "clinical_scope": "Recuperar una categoría RECIST expresamente documentada para el episodio tumoral del paciente tratado con fluoropirimidinas administradas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI). Si hay varias evaluaciones pertinentes, esta fila admite una sola: proponer la primera si el orden clínico está acreditado por las fechas de evaluación o por un ordinal explícito. Abstenerse si el orden o la atribución son dudosos, o si solo constan un plan, otro tratamiento u otro sujeto. No deducir RECIST de medidas de lesiones, porcentajes, imágenes, síntomas ni de la evolución del cáncer (406).",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques que acrediten la categoría RECIST, su fecha si consta y el vínculo con el tratamiento administrado. Si hay varias evaluaciones, localizar el respaldo del orden que identifica la primera."
+    }
+  ]
+}

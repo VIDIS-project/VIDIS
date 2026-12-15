@@ -1,0 +1,102 @@
+{
+  "version": 2,
+  "dictionary_ref": "cu04/105/fenotipo-dpyd/v1",
+  "fields": [
+    {
+      "id": "genotipo_dpyd_1",
+      "variable_id": "genotipo_dpyd_1",
+      "kind": "text",
+      "rule_ref": "cu04/105/fila-455/literal",
+      "review_only": true
+    },
+    {
+      "id": "genotipo_dpyd_2",
+      "variable_id": "genotipo_dpyd_2",
+      "kind": "text",
+      "rule_ref": "cu04/105/fila-456/literal",
+      "review_only": true
+    },
+    {
+      "id": "genotipo_dpyd_3",
+      "variable_id": "genotipo_dpyd_3",
+      "kind": "text",
+      "rule_ref": "cu04/105/fila-457/literal",
+      "review_only": true
+    },
+    {
+      "id": "genotipo_dpyd_4",
+      "variable_id": "genotipo_dpyd_4",
+      "kind": "text",
+      "rule_ref": "cu04/105/fila-458/literal",
+      "review_only": true
+    },
+    {
+      "id": "fenotipo_dpyd",
+      "variable_id": "fenotipo_dpyd",
+      "kind": "text",
+      "rule_ref": "cu04/105/fila-459/literal",
+      "review_only": true
+    }
+  ],
+  "clinical": [
+    {
+      "id": "genotipo_dpyd_1",
+      "value_type": "string",
+      "reference": "cu04/105/fila-455/definicion",
+      "label": "Genotipo DPYD 1",
+      "form": "PGx Fluoropirimidinas",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar el resultado literal de la determinación de DPYD 2A del paciente. Distinguir resultado positivo, negativo explícito, pendiente o no concluyente documentados; conservar los calificadores del resultado. Abstenerse si no consta la determinación de esta variante o si su resultado no puede atribuirse a la prueba del paciente. Un listado de variantes del panel, el resultado de otra variante, un antecedente familiar, el fenotipo o la actividad no documentan este resultado. No inferir equivalencias genéticas.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques que vinculen la variante, su prueba y el resultado íntegro con el paciente, incluidos los calificadores que distinguen un resultado definitivo de uno pendiente o no concluyente."
+    },
+    {
+      "id": "genotipo_dpyd_2",
+      "value_type": "string",
+      "reference": "cu04/105/fila-456/definicion",
+      "label": "Genotipo DPYD 2",
+      "form": "PGx Fluoropirimidinas",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar el resultado literal de la determinación de DPYD 13 del paciente. Distinguir resultado positivo, negativo explícito, pendiente o no concluyente documentados; conservar los calificadores del resultado. Abstenerse si no consta la determinación de esta variante o si su resultado no puede atribuirse a la prueba del paciente. Un listado de variantes del panel, el resultado de otra variante, un antecedente familiar, el fenotipo o la actividad no documentan este resultado. No inferir equivalencias genéticas.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques que vinculen la variante, su prueba y el resultado íntegro con el paciente, incluidos los calificadores que distinguen un resultado definitivo de uno pendiente o no concluyente."
+    },
+    {
+      "id": "genotipo_dpyd_3",
+      "value_type": "string",
+      "reference": "cu04/105/fila-457/definicion",
+      "label": "Genotipo DPYD 3",
+      "form": "PGx Fluoropirimidinas",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar el resultado literal de la determinación de DPYD haplotipo B3 del paciente. Distinguir resultado positivo, negativo explícito, pendiente o no concluyente documentados; conservar los calificadores del resultado. La correspondencia de esta tercera posición es provisional por una errata de la aclaración del estudio. Abstenerse si no consta la determinación de esta variante o si su resultado no puede atribuirse a la prueba del paciente. Un listado de variantes del panel, el resultado de otra variante, un antecedente familiar, el fenotipo o la actividad no documentan este resultado. No inferir equivalencias genéticas.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques que vinculen la variante, su prueba y el resultado íntegro con el paciente, incluidos los calificadores que distinguen un resultado definitivo de uno pendiente o no concluyente."
+    },
+    {
+      "id": "genotipo_dpyd_4",
+      "value_type": "string",
+      "reference": "cu04/105/fila-458/definicion",
+      "label": "Genotipo DPYD 4",
+      "form": "PGx Fluoropirimidinas",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar el resultado literal de la determinación de DPYD D949V del paciente. Distinguir resultado positivo, negativo explícito, pendiente o no concluyente documentados; conservar los calificadores del resultado. Abstenerse si no consta la determinación de esta variante o si su resultado no puede atribuirse a la prueba del paciente. Un listado de variantes del panel, el resultado de otra variante, un antecedente familiar, el fenotipo o la actividad no documentan este resultado. No inferir equivalencias genéticas.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques que vinculen la variante, su prueba y el resultado íntegro con el paciente, incluidos los calificadores que distinguen un resultado definitivo de uno pendiente o no concluyente."
+    },
+    {
+      "id": "fenotipo_dpyd",
+      "reference": "cu04/105/fila-459/definicion",
+      "label": "Fenotipo DPYD",
+      "form": "PGx Fluoropirimidinas",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Proponer únicamente el texto literal del fenotipo DPYD afirmado explícita e inequívocamente para el paciente en el informe cuando no conste genotipo disponible. Por ejemplo, de «Fenotipo DPYD: metabolizador intermedio» recuperar «metabolizador intermedio», sin normalizar ni traducir. No deducir el fenotipo del genotipo, las variantes, la puntuación de actividad, el uracilo, el cociente uracilo/dihidrouracilo, la concentración del fármaco u otros resultados analíticos. La ausencia de variantes no acredita un fenotipo normal y la ausencia de mención no es una negación. Si consta genotipo disponible, el fenotipo no es necesario para el estudio; conservar el informe como contexto sin proponer fenotipo. Si solo consta un panel parcial o no se dispone de contexto suficiente para valorar la disponibilidad del genotipo, dejar la aplicabilidad pendiente y abstenerse. La selección de la fila 459 por sí sola no indica ausencia de genotipo. Conservar como contexto, con su polaridad, sujeto y motivo de insuficiencia cuando proceda, las sospechas y las menciones de otros sujetos o de ámbito, fecha o episodio inciertos. Conservar las alternativas y sus relaciones. Si los informes discrepan en el mismo ámbito, señalar contradicción. Si hay momentos o episodios distintos sin criterio documental para seleccionar, señalar seleccion_temporal_pendiente y conservar las fechas explícitas, sin elegir el informe más reciente ni sustituir la fecha del hecho por la del informe. Abstenerse si la cobertura es insuficiente.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Citas literales con documento, página y bloque que acrediten el fenotipo explícito, su atribución al paciente y el ámbito pertinente. Conservar las citas de cada alternativa, de las menciones contextuales y de las fechas documentadas cuando sean relevantes."
+    }
+  ]
+}

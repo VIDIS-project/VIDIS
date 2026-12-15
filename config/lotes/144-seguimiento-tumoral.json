@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dictionary_ref": "cu04/144/seguimiento-tumoral-auxiliar/v1",
+  "fields": [
+    {
+      "id": "fecha_seguimiento_tumoral_sin_columna",
+      "variable_id": "fecha_seguimiento_tumoral_sin_columna",
+      "kind": "date_dmy",
+      "rule_ref": "cu04/144/seguimiento-tumoral-auxiliar/revision-local",
+      "review_only": true
+    }
+  ],
+  "clinical": [
+    {
+      "id": "fecha_seguimiento_tumoral_sin_columna",
+      "reference": "cu04/144/seguimiento-tumoral-auxiliar/definicion",
+      "label": "Último seguimiento tumoral (columna pendiente)",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "clinical_scope": "Identifica el último seguimiento documentado del proceso tumoral del paciente en el episodio de interés con fluoropirimidinas administradas. Considera el alta clínica, la última consulta oncológica o el exitus con fecha acreditada. Una evaluación clínica durante un cambio de tratamiento puede contar si documenta seguimiento del proceso tumoral. Propón la fecha completa solo si no consta una columna inequívoca de seguimiento de primera, segunda o tercera línea (367, 373, 379). Si hay varias fechas plausibles para el último seguimiento y no se puede resolver cuál corresponde al hecho, conserva por separado las candidatas sin columna inequívoca. Excluye seguimientos con columna acreditada, consultas ajenas al proceso, citas futuras, administración aislada del tratamiento y fechas administrativas de firma, impresión, informe o alta sin vínculo con el hecho clínico. No completes fechas parciales ni deduzcas la línea por cronología.",
+      "sources": "Bloques documentales de la ejecución.",
+      "evidence": "Selecciona el bloque que documenta el evento de seguimiento y su fecha completa. Añade otro bloque solo si hace falta para vincular el hecho al tumor y episodio de interés. La fecha más reciente por sí sola no acredita el último seguimiento."
+    }
+  ]
+}

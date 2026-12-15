@@ -1,0 +1,615 @@
+{
+  "version": 2,
+  "dictionary_ref": "cu04/106/v1",
+  "clinical": [
+    {
+      "id": "l_nea_de_tratamiento_1",
+      "reference": "cu04/106/v1/422/definicion",
+      "label": "Línea de tratamiento",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Conserva el literal de la línea identificada explícitamente en el episodio de quimioterapia. No infieras ordinales a partir del esquema, la cronología o el total de líneas. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "ciclo_n_mero",
+      "reference": "cu04/106/v1/423/definicion",
+      "label": "Ciclo de tratamiento número",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Recupera el número entero de un ciclo explícitamente identificado para el episodio. Distingue el número de ciclo de recuentos, fechas, visitas y ciclos meramente previstos. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "reducci_n_dosis",
+      "reference": "cu04/106/v1/425/definicion",
+      "label": "Reducción dosis",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Busca reducción de dosis documentado como efectivamente realizado en el episodio. Conserva planes, prescripciones y sospechas como contexto. Devuelve Sí ante realización afirmada y el valor negado «no» solo con polaridad negada y negación explícita de ese ajuste en el episodio. El silencio no es No. Si constan dosis anteriores, resultantes o fechas del ajuste, conserva ese contexto en los bloques de respaldo. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "ciclo_reducci_n_dosis",
+      "reference": "cu04/106/v1/426/definicion",
+      "label": "Ciclo reducción dosis",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Busca reducción de dosis documentado como efectivamente realizado en el episodio. Conserva planes, prescripciones y sospechas como contexto. Conserva el ciclo literal atribuido explícitamente a esa misma modificación. Si constan dosis anteriores, resultantes o fechas del ajuste, conserva ese contexto en los bloques de respaldo. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "porcentaje_reducci_n_de_do",
+      "reference": "cu04/106/v1/427/definicion",
+      "label": "Porcentaje/cantidad reducción de dosis",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Busca reducción de dosis documentado como efectivamente realizado en el episodio. Conserva planes, prescripciones y sospechas como contexto. Conserva el detalle literal atribuido explícitamente a esa misma modificación. No calcules porcentajes, cantidades o duraciones ni conviertas unidades. Mantén los detalles explícitos del ajuste, con la dosis y la fecha documentadas en los bloques de respaldo. Ni la dosis resultante por sí sola ni dos dosis sin una referencia de ajuste acreditan su magnitud. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "aumento_dosis",
+      "reference": "cu04/106/v1/428/definicion",
+      "label": "Aumento dosis",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Busca aumento de dosis documentado como efectivamente realizado en el episodio. Conserva planes, prescripciones y sospechas como contexto. Devuelve Sí ante realización afirmada y el valor negado «no» solo con polaridad negada y negación explícita de ese ajuste en el episodio. El silencio no es No. Si constan dosis anteriores, resultantes o fechas del ajuste, conserva ese contexto en los bloques de respaldo. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "ciclo_aumento_dosis",
+      "reference": "cu04/106/v1/429/definicion",
+      "label": "Ciclo aumento dosis",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Busca aumento de dosis documentado como efectivamente realizado en el episodio. Conserva planes, prescripciones y sospechas como contexto. Conserva el ciclo literal atribuido explícitamente a esa misma modificación. Si constan dosis anteriores, resultantes o fechas del ajuste, conserva ese contexto en los bloques de respaldo. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "porcentaje_cantidad_aument",
+      "reference": "cu04/106/v1/430/definicion",
+      "label": "Porcentaje/cantidad aumento dosis",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Busca aumento de dosis documentado como efectivamente realizado en el episodio. Conserva planes, prescripciones y sospechas como contexto. Conserva el detalle literal atribuido explícitamente a esa misma modificación. No calcules porcentajes, cantidades o duraciones ni conviertas unidades. Mantén los detalles explícitos del ajuste, con la dosis y la fecha documentadas en los bloques de respaldo. Ni la dosis resultante por sí sola ni dos dosis sin una referencia de ajuste acreditan su magnitud. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "retraso_en_la_dosis",
+      "reference": "cu04/106/v1/431/definicion",
+      "label": "Retraso en la dosis",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Busca retraso de dosis documentado como efectivamente realizado en el episodio. Conserva planes, prescripciones y sospechas como contexto. Devuelve Sí ante realización afirmada y el valor negado «no» solo con polaridad negada y negación explícita de ese ajuste en el episodio. El silencio no es No. El bloque de respaldo puede aportar duración o motivo cuando consten, aunque el otro detalle quede pendiente. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "especificar_retraso_en_la",
+      "reference": "cu04/106/v1/432/definicion",
+      "label": "Especificar retraso en la dosis",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Busca retraso de dosis documentado como efectivamente realizado en el episodio. Conserva planes, prescripciones y sospechas como contexto. Recupera la duración y motivo explícitos del mismo retraso, con sus expresiones originales. Si solo se documenta una de las dos partes, conserva la parte que consta y deja la otra pendiente. La duración no indica la causa. No atribuyas como motivo una toxicidad o un evento concomitante sin nexo explícito. No calcules porcentajes, cantidades o duraciones ni conviertas unidades. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "grado_ctcae_anemia",
+      "reference": "cu04/106/v1/433/definicion",
+      "label": "Grado CTCAE Anemia",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Recupera únicamente el grado CTCAE explícito de anemia (1–5) para el episodio documentado. No gradúes síntomas ni analíticas. Si falta un grado atribuible o el grado está descartado, conserva el original como contexto sin valor. No uses 555. No combines menciones del mismo efecto de ciclos distintos ni propongas un grado si las menciones del mismo ciclo se contradicen. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "grado_ctcae_leucopenia",
+      "reference": "cu04/106/v1/435/definicion",
+      "label": "Grado CTCAE Leucopenia",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Recupera únicamente el grado CTCAE explícito de leucopenia (1–5) para el episodio documentado. No gradúes síntomas ni analíticas. Si falta un grado atribuible o el grado está descartado, conserva el original como contexto sin valor. No uses 555. No combines menciones del mismo efecto de ciclos distintos ni propongas un grado si las menciones del mismo ciclo se contradicen. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "grado_ctcae_trombocitopenia",
+      "reference": "cu04/106/v1/439/definicion",
+      "label": "Grado CTCAE Trombocitopenia",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Recupera únicamente el grado CTCAE explícito de trombocitopenia (1–5) para el episodio documentado. No gradúes síntomas ni analíticas. Si falta un grado atribuible o el grado está descartado, conserva el original como contexto sin valor. No uses 555. No combines menciones del mismo efecto de ciclos distintos ni propongas un grado si las menciones del mismo ciclo se contradicen. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "grado_ctcae_nauseas",
+      "reference": "cu04/106/v1/441/definicion",
+      "label": "Grado CTCAE Nauseas",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Recupera únicamente el grado CTCAE explícito de náuseas (1–5) para el episodio documentado. No gradúes síntomas ni analíticas. Si falta un grado atribuible o el grado está descartado, conserva el original como contexto sin valor. No uses 555. No combines menciones del mismo efecto de ciclos distintos ni propongas un grado si las menciones del mismo ciclo se contradicen. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "grado_ctcae_v_mitos",
+      "reference": "cu04/106/v1/442/definicion",
+      "label": "Grado CTCAE Vómitos",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Recupera únicamente el grado CTCAE explícito de vómitos (1–5) para el episodio documentado. No gradúes síntomas ni analíticas. Si falta un grado atribuible o el grado está descartado, conserva el original como contexto sin valor. No uses 555. No combines menciones del mismo efecto de ciclos distintos ni propongas un grado si las menciones del mismo ciclo se contradicen. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "grado_ctcae_mucositis",
+      "reference": "cu04/106/v1/443/definicion",
+      "label": "Grado CTCAE Mucositis",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Recupera únicamente el grado CTCAE explícito de mucositis (1–5) para el episodio documentado. No gradúes síntomas ni analíticas. Si falta un grado atribuible o el grado está descartado, conserva el original como contexto sin valor. No uses 555. No combines menciones del mismo efecto de ciclos distintos ni propongas un grado si las menciones del mismo ciclo se contradicen. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "grado_ctcae_diarrea",
+      "reference": "cu04/106/v1/444/definicion",
+      "label": "Grado CTCAE Diarrea",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Recupera únicamente el grado CTCAE explícito de diarrea (1–5) para el episodio documentado. No gradúes síntomas ni analíticas. Si falta un grado atribuible o el grado está descartado, conserva el original como contexto sin valor. No uses 555. No combines menciones del mismo efecto de ciclos distintos ni propongas un grado si las menciones del mismo ciclo se contradicen. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "grado_ctcae_neuropat_a",
+      "reference": "cu04/106/v1/445/definicion",
+      "label": "Grado CTCAE Neuropatía",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Recupera únicamente el grado CTCAE explícito de neuropatía (1–5) para el episodio documentado. No gradúes síntomas ni analíticas. Si falta un grado atribuible o el grado está descartado, conserva el original como contexto sin valor. No uses 555. No combines menciones del mismo efecto de ciclos distintos ni propongas un grado si las menciones del mismo ciclo se contradicen. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "grado_ctcae_s_ndrome_mano",
+      "reference": "cu04/106/v1/448/definicion",
+      "label": "Grado CTCAE Síndrome mano-pie",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Recupera únicamente el grado CTCAE explícito de síndrome mano-pie (1–5) para el episodio documentado. No gradúes síntomas ni analíticas. Si falta un grado atribuible o el grado está descartado, conserva el original como contexto sin valor. No uses 555. No combines menciones del mismo efecto de ciclos distintos ni propongas un grado si las menciones del mismo ciclo se contradicen. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "grado_ctcae_alopecia",
+      "reference": "cu04/106/v1/449/definicion",
+      "label": "Grado CTCAE Alopecia",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Recupera únicamente el grado CTCAE explícito de alopecia (1–5) para el episodio documentado. No gradúes síntomas ni analíticas. Si falta un grado atribuible o el grado está descartado, conserva el original como contexto sin valor. No uses 555. No combines menciones del mismo efecto de ciclos distintos ni propongas un grado si las menciones del mismo ciclo se contradicen. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule en su propio pasaje el hecho y el valor con la línea y el ciclo que consten. Incluye la frase completa y su encabezado si es el que delimita el episodio. Distingue cada episodio aunque coincidan sus valores. Conserva las menciones con vínculo incierto como contexto y marca la selección temporal pendiente cuando corresponda.",
+      "complete_coverage": true
+    },
+    {
+      "id": "grado_ctcae_neutropenia",
+      "reference": "cu04/106/fila-446/definicion",
+      "label": "Grado CTCAE Neutropenia",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "clinical_scope": "Recupera únicamente el grado CTCAE explícito de neutropenia (1–5) para el episodio documentado. No gradúes síntomas ni analíticas. Si falta un grado atribuible o el grado está descartado, conserva el original como contexto sin valor. No uses 555. No combines menciones del mismo efecto de ciclos distintos ni propongas un grado si las menciones del mismo ciclo se contradicen. Exigir vínculo explícito con el paciente, la línea y el ciclo de quimioterapia. Si se describen varios ciclos sin un único ciclo inequívoco para el campo, conservar el original para revisión. Una coincidencia de valores entre ciclos no acredita un episodio único. Correspondencia provisional con el grado explícito impreso en la fila 446; un recuento o una afirmación de presencia no acredita ese grado.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques que atribuyan explícitamente el grado CTCAE a neutropenia en ese ciclo del paciente.",
+      "complete_coverage": true
+    },
+    {
+      "id": "recuento_hemoglobina",
+      "value_type": "string",
+      "reference": "cu04/106/fila-434/definicion",
+      "label": "Recuento hemoglobina",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar la primera medición de hemoglobina documentada como parte de la toxicidad del ciclo, con cantidad, unidad originales y fecha si consta. Diferenciar la primera medición de toxicidad de controles de recuperación o analíticas ajenas al episodio. No completar ni convertir unidades ni derivar un grado CTCAE. Si no consta con claridad el orden o hay más de un ciclo o medición posibles, conservar las alternativas como propuestas separadas, con las fechas y ciclos documentados cuando permitan distinguirlas. No mezclar mediciones de ciclos distintos ni inferir su atribución.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques con la medición íntegra y su vínculo explícito con el episodio de toxicidad, la línea y el ciclo del paciente."
+    },
+    {
+      "id": "recuento_leucocitos",
+      "value_type": "string",
+      "reference": "cu04/106/fila-436/definicion",
+      "label": "Recuento leucocitos",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar la primera medición de leucocitos documentada como parte de la toxicidad del ciclo, con cantidad, unidad originales y fecha si consta. Diferenciar la primera medición de toxicidad de controles de recuperación o analíticas ajenas al episodio. No completar ni convertir unidades ni derivar un grado CTCAE. Si no consta con claridad el orden o hay más de un ciclo o medición posibles, conservar las alternativas como propuestas separadas, con las fechas y ciclos documentados cuando permitan distinguirlas. No mezclar mediciones de ciclos distintos ni inferir su atribución.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques con la medición íntegra y su vínculo explícito con el episodio de toxicidad, la línea y el ciclo del paciente."
+    },
+    {
+      "id": "recuento_neutrofilos",
+      "value_type": "string",
+      "reference": "cu04/106/fila-438/definicion",
+      "label": "Recuento neutrófilos",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar la primera medición de neutrófilos documentada como parte de la toxicidad del ciclo, con cantidad, unidad originales y fecha si consta. Diferenciar la primera medición de toxicidad de controles de recuperación o analíticas ajenas al episodio. No completar ni convertir unidades ni derivar un grado CTCAE. Si no consta con claridad el orden o hay más de un ciclo o medición posibles, conservar las alternativas como propuestas separadas, con las fechas y ciclos documentados cuando permitan distinguirlas. No mezclar mediciones de ciclos distintos ni inferir su atribución.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques con la medición íntegra y su vínculo explícito con el episodio de toxicidad, la línea y el ciclo del paciente."
+    },
+    {
+      "id": "recuento_trombocitos",
+      "value_type": "string",
+      "reference": "cu04/106/fila-440/definicion",
+      "label": "Recuento trombocitos",
+      "form": "Efectos Adversos QT",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar la primera medición de trombocitos documentada como parte de la toxicidad del ciclo, con cantidad, unidad originales y fecha si consta. Diferenciar la primera medición de toxicidad de controles de recuperación o analíticas ajenas al episodio. No completar ni convertir unidades ni derivar un grado CTCAE. Si no consta con claridad el orden o hay más de un ciclo o medición posibles, conservar las alternativas como propuestas separadas, con las fechas y ciclos documentados cuando permitan distinguirlas. No mezclar mediciones de ciclos distintos ni inferir su atribución.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques con la medición íntegra y su vínculo explícito con el episodio de toxicidad, la línea y el ciclo del paciente."
+    }
+  ],
+  "fields": [
+    {
+      "id": "l_nea_de_tratamiento_1",
+      "variable_id": "l_nea_de_tratamiento_1",
+      "rule_ref": "cu04/106/v1/422/correspondencia-experimental",
+      "kind": "text",
+      "review_only": true
+    },
+    {
+      "id": "ciclo_n_mero",
+      "variable_id": "ciclo_n_mero",
+      "rule_ref": "cu04/106/v1/423/correspondencia-experimental",
+      "kind": "number",
+      "review_only": true,
+      "precision": 0
+    },
+    {
+      "id": "reducci_n_dosis",
+      "variable_id": "reducci_n_dosis",
+      "rule_ref": "cu04/106/v1/425/correspondencia-experimental",
+      "kind": "yesno",
+      "review_only": true,
+      "options": {
+        "0": "No",
+        "1": "Sí"
+      },
+      "negated_matches": {
+        "no": 0
+      }
+    },
+    {
+      "id": "ciclo_reducci_n_dosis",
+      "variable_id": "ciclo_reducci_n_dosis",
+      "rule_ref": "cu04/106/v1/426/correspondencia-experimental",
+      "kind": "text",
+      "review_only": true,
+      "visibility": "[reducci_n_dosis] = '1'",
+      "visibility_ref": "R9"
+    },
+    {
+      "id": "porcentaje_reducci_n_de_do",
+      "variable_id": "porcentaje_reducci_n_de_do",
+      "rule_ref": "cu04/106/v1/427/correspondencia-experimental",
+      "kind": "text",
+      "review_only": true,
+      "visibility": "[reducci_n_dosis] = '1'",
+      "visibility_ref": "R9"
+    },
+    {
+      "id": "aumento_dosis",
+      "variable_id": "aumento_dosis",
+      "rule_ref": "cu04/106/v1/428/correspondencia-experimental",
+      "kind": "yesno",
+      "review_only": true,
+      "options": {
+        "0": "No",
+        "1": "Sí"
+      },
+      "negated_matches": {
+        "no": 0
+      }
+    },
+    {
+      "id": "ciclo_aumento_dosis",
+      "variable_id": "ciclo_aumento_dosis",
+      "rule_ref": "cu04/106/v1/429/correspondencia-experimental",
+      "kind": "text",
+      "review_only": true,
+      "visibility": "[aumento_dosis] = '1'",
+      "visibility_ref": "R10"
+    },
+    {
+      "id": "porcentaje_cantidad_aument",
+      "variable_id": "porcentaje_cantidad_aument",
+      "rule_ref": "cu04/106/v1/430/correspondencia-experimental",
+      "kind": "text",
+      "review_only": true,
+      "visibility": "[aumento_dosis] = '1'",
+      "visibility_ref": "R10"
+    },
+    {
+      "id": "retraso_en_la_dosis",
+      "variable_id": "retraso_en_la_dosis",
+      "rule_ref": "cu04/106/v1/431/correspondencia-experimental",
+      "kind": "yesno",
+      "review_only": true,
+      "options": {
+        "0": "No",
+        "1": "Sí"
+      },
+      "negated_matches": {
+        "no": 0
+      }
+    },
+    {
+      "id": "especificar_retraso_en_la",
+      "variable_id": "especificar_retraso_en_la",
+      "rule_ref": "cu04/106/v1/432/correspondencia-experimental",
+      "kind": "text",
+      "review_only": true,
+      "visibility": "[retraso_en_la_dosis] = '1'",
+      "visibility_ref": "R11"
+    },
+    {
+      "id": "grado_ctcae_anemia",
+      "variable_id": "grado_ctcae_anemia",
+      "rule_ref": "cu04/106/v1/433/correspondencia-experimental",
+      "kind": "dropdown",
+      "review_only": true,
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "555": "No disponible"
+      },
+      "absence_codes": [
+        555
+      ]
+    },
+    {
+      "id": "grado_ctcae_leucopenia",
+      "variable_id": "grado_ctcae_leucopenia",
+      "rule_ref": "cu04/106/v1/435/correspondencia-experimental",
+      "kind": "dropdown",
+      "review_only": true,
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "555": "No disponible"
+      },
+      "absence_codes": [
+        555
+      ]
+    },
+    {
+      "id": "grado_ctcae_trombocitopenia",
+      "variable_id": "grado_ctcae_trombocitopenia",
+      "rule_ref": "cu04/106/v1/439/correspondencia-experimental",
+      "kind": "dropdown",
+      "review_only": true,
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "555": "No disponible"
+      },
+      "absence_codes": [
+        555
+      ]
+    },
+    {
+      "id": "grado_ctcae_nauseas",
+      "variable_id": "grado_ctcae_nauseas",
+      "rule_ref": "cu04/106/v1/441/correspondencia-experimental",
+      "kind": "dropdown",
+      "review_only": true,
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "555": "No disponible"
+      },
+      "absence_codes": [
+        555
+      ]
+    },
+    {
+      "id": "grado_ctcae_v_mitos",
+      "variable_id": "grado_ctcae_v_mitos",
+      "rule_ref": "cu04/106/v1/442/correspondencia-experimental",
+      "kind": "dropdown",
+      "review_only": true,
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "555": "No disponible"
+      },
+      "absence_codes": [
+        555
+      ]
+    },
+    {
+      "id": "grado_ctcae_mucositis",
+      "variable_id": "grado_ctcae_mucositis",
+      "rule_ref": "cu04/106/v1/443/correspondencia-experimental",
+      "kind": "dropdown",
+      "review_only": true,
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "555": "No disponible"
+      },
+      "absence_codes": [
+        555
+      ]
+    },
+    {
+      "id": "grado_ctcae_diarrea",
+      "variable_id": "grado_ctcae_diarrea",
+      "rule_ref": "cu04/106/v1/444/correspondencia-experimental",
+      "kind": "dropdown",
+      "review_only": true,
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "555": "No disponible"
+      },
+      "absence_codes": [
+        555
+      ]
+    },
+    {
+      "id": "grado_ctcae_neuropat_a",
+      "variable_id": "grado_ctcae_neuropat_a",
+      "rule_ref": "cu04/106/v1/445/correspondencia-experimental",
+      "kind": "dropdown",
+      "review_only": true,
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "555": "No disponible"
+      },
+      "absence_codes": [
+        555
+      ]
+    },
+    {
+      "id": "grado_ctcae_s_ndrome_mano",
+      "variable_id": "grado_ctcae_s_ndrome_mano",
+      "rule_ref": "cu04/106/v1/448/correspondencia-experimental",
+      "kind": "dropdown",
+      "review_only": true,
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "555": "No disponible"
+      },
+      "absence_codes": [
+        555
+      ]
+    },
+    {
+      "id": "grado_ctcae_alopecia",
+      "variable_id": "grado_ctcae_alopecia",
+      "rule_ref": "cu04/106/v1/449/correspondencia-experimental",
+      "kind": "dropdown",
+      "review_only": true,
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "555": "No disponible"
+      },
+      "absence_codes": [
+        555
+      ]
+    },
+    {
+      "id": "grado_ctcae_neutropenia",
+      "variable_id": "grado_ctcae_neutropenia",
+      "rule_ref": "cu04/106/fila-446/correspondencia-provisional",
+      "kind": "dropdown",
+      "review_only": true,
+      "options": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "555": "No disponible"
+      },
+      "absence_codes": [
+        555
+      ]
+    },
+    {
+      "id": "recuento_hemoglobina",
+      "variable_id": "recuento_hemoglobina",
+      "kind": "text",
+      "review_only": true,
+      "rule_ref": "cu04/106/fila-434/literal"
+    },
+    {
+      "id": "recuento_leucocitos",
+      "variable_id": "recuento_leucocitos",
+      "kind": "text",
+      "review_only": true,
+      "rule_ref": "cu04/106/fila-436/literal"
+    },
+    {
+      "id": "recuento_neutrofilos",
+      "variable_id": "recuento_neutrofilos",
+      "kind": "text",
+      "review_only": true,
+      "rule_ref": "cu04/106/fila-438/literal"
+    },
+    {
+      "id": "recuento_trombocitos",
+      "variable_id": "recuento_trombocitos",
+      "kind": "text",
+      "review_only": true,
+      "rule_ref": "cu04/106/fila-440/literal"
+    }
+  ]
+}

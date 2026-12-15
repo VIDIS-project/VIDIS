@@ -1,0 +1,6 @@
+# La API del piloto comprueba las huellas SHA-256 de estos archivos.
+tests/fixtures/onco_309_342_367.json text eol=lf
+tests/fixtures/onco_digital_consulta.pdf -text
+tests/fixtures/onco_digital_seguimiento.pdf -text
+tests/fixtures/onco_escaneado_consulta.pdf -text
+tests/fixtures/onco_escaneado_seguimiento.pdf -text

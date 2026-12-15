@@ -1,0 +1,153 @@
+{
+  "version": 2,
+  "dictionary_ref": "cu04/102/primera-linea-qt/v1",
+  "fields": [
+    {
+      "id": "porp_sito_de_la_quimiotera",
+      "kind": "checkbox",
+      "variable_id": "porp_sito_de_la_quimiotera",
+      "rule_ref": "cu04/102/v1/361/correspondencia-o10",
+      "options": {
+        "1": "Curativo",
+        "2": "Adyuvante",
+        "3": "Neoadyuvante",
+        "4": "Paliativo"
+      },
+      "visibility": "[tipo_de_tratamiento1(2)] = '1'",
+      "visibility_ref": "R3"
+    },
+    {
+      "id": "lineas_de_quimioterapia_re",
+      "kind": "number",
+      "variable_id": "lineas_de_quimioterapia_re",
+      "rule_ref": "cu04/102/v1/362/total-explicito",
+      "minimum": 0,
+      "precision": 0,
+      "visibility": "[tipo_de_tratamiento1(2)] = '1'",
+      "visibility_ref": "R3"
+    },
+    {
+      "id": "linea_qt_1",
+      "kind": "text",
+      "variable_id": "linea_qt_1",
+      "rule_ref": "cu04/102/v1/363/esquema-literal",
+      "review_only": true,
+      "visibility": "[tipo_de_tratamiento1(2)] = '1' and [lineas_de_quimioterapia_re] >= '1'",
+      "visibility_ref": "R4"
+    },
+    {
+      "id": "ciclos_qt_1",
+      "kind": "text",
+      "variable_id": "ciclos_qt_1",
+      "rule_ref": "cu04/102/v1/364/recuento-literal",
+      "review_only": true,
+      "visibility": "[tipo_de_tratamiento1(2)] = '1' and [lineas_de_quimioterapia_re] >= '1'",
+      "visibility_ref": "R4"
+    },
+    {
+      "id": "inicio_qt_linea_1",
+      "kind": "date_dmy",
+      "variable_id": "inicio_qt_linea_1",
+      "rule_ref": "cu04/102/v1/365/inicio-efectivo",
+      "visibility": "[tipo_de_tratamiento1(2)] = '1' and [lineas_de_quimioterapia_re] >= '1'",
+      "visibility_ref": "R4"
+    },
+    {
+      "id": "fecha_progresion_linea_1",
+      "kind": "date_dmy",
+      "variable_id": "fecha_progresion_linea_1",
+      "rule_ref": "cu04/102/v1/366/progresion-documentada",
+      "visibility": "[tipo_de_tratamiento1(2)] = '1' and [lineas_de_quimioterapia_re] >= '1'",
+      "visibility_ref": "R4"
+    },
+    {
+      "id": "dosis",
+      "variable_id": "dosis",
+      "kind": "text",
+      "review_only": true,
+      "rule_ref": "cu04/102/fila-368/literal",
+      "visibility": "[tipo_de_tratamiento1(2)] = '1' and [lineas_de_quimioterapia_re] >= '1'",
+      "visibility_ref": "R4"
+    }
+  ],
+  "clinical": [
+    {
+      "id": "porp_sito_de_la_quimiotera",
+      "reference": "cu04/102/v1/361/definicion",
+      "label": "Porpósito de la quimioterapia",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "clinical_scope": "Recuperar cada propósito explícito de la quimioterapia del tumor efectivamente administrada al paciente. Mantener una mención con evidencia propia por opción O10. Conservar como contexto la finalidad de un plan o prescripción sin administración documentada. No inferir el propósito por estadio, fármacos, respuesta ni por otras opciones. Las opciones sin evidencia quedan indeterminadas. Limitar al tumor y episodio del paciente vinculados documentalmente a fluoropirimidinas administradas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI). Ante un plan o prescripción sin administración, conservar el motivo documentado de no administración como contexto.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que vincule la opción con la quimioterapia efectivamente administrada al paciente.",
+      "complete_coverage": false
+    },
+    {
+      "id": "lineas_de_quimioterapia_re",
+      "reference": "cu04/102/v1/362/definicion",
+      "label": "Lineas de quimioterapia recibidas",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "clinical_scope": "Recuperar únicamente el total explícito de líneas de quimioterapia del tumor efectivamente recibidas por el paciente como número entero no negativo. Un cambio de tratamiento farmacológico constituye una nueva línea; un cambio de dosis aislado no basta. Una mención ordinal, una cota, una enumeración de líneas, los ciclos o el cambio por sí solo no determinan el total. No reconstruir la numeración cuando se intercalan otros tratamientos. Excluir líneas previstas o prescritas sin administración documentada. Solo considerar cero si se documenta explícitamente como total. Conservar alternativas si hay totales de distintos momentos o episodios sin selección inequívoca; no elegir por la fecha del informe. Limitar al tumor y episodio del paciente vinculados documentalmente a fluoropirimidinas administradas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI). Ante un plan o prescripción sin administración, conservar el motivo documentado de no administración como contexto.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal con el número y su vínculo con el total de líneas efectivamente recibidas por el paciente.",
+      "complete_coverage": true
+    },
+    {
+      "id": "linea_qt_1",
+      "reference": "cu04/102/v1/363/definicion",
+      "label": "Linea QT 1",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "clinical_scope": "Recuperar como texto literal el esquema explícitamente vinculado a la primera línea de quimioterapia administrada al paciente. Mantener la descripción original, sin abreviar ni completar. Conservar como contexto esquemas previstos o prescritos y los cambios aislados de dosis. Un cambio de tratamiento farmacológico constituye una nueva línea, pero no permite determinar su ordinal si no consta explícitamente. Si el mismo episodio no se puede identificar de forma inequívoca, conservar las menciones y dejar la selección pendiente. Limitar al tumor y episodio del paciente vinculados documentalmente a fluoropirimidinas administradas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI). Ante un plan o prescripción sin administración, conservar el motivo documentado de no administración como contexto.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal que contenga el esquema y documente su vínculo con la primera línea administrada al paciente.",
+      "complete_coverage": false
+    },
+    {
+      "id": "ciclos_qt_1",
+      "reference": "cu04/102/v1/364/definicion",
+      "label": "Ciclos QT 1",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "clinical_scope": "Recuperar como texto el recuento explícito de ciclos administrados al paciente y vinculado a primera línea. Conservar la expresión literal del recuento. No usar el número de un ciclo aislado ni contar menciones de administración. Distinguir ciclos administrados de los previstos o prescritos. Ante recuentos incompatibles o de momentos distintos sin selección inequívoca, conservar las alternativas. Limitar al tumor y episodio del paciente vinculados documentalmente a fluoropirimidinas administradas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI). Ante un plan o prescripción sin administración, conservar el motivo documentado de no administración como contexto.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal con el recuento de ciclos administrados y su vínculo con la primera línea del paciente.",
+      "complete_coverage": false
+    },
+    {
+      "id": "inicio_qt_linea_1",
+      "reference": "cu04/102/v1/365/definicion",
+      "label": "Inicio QT linea 1",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "clinical_scope": "Recuperar la fecha de calendario completa del inicio efectivo de la primera línea de quimioterapia del paciente. Conservar como contexto las fechas de planificación, prescripción, informe o prueba que carezcan de un vínculo explícito con el inicio. No completar fechas parciales ni deducir el inicio de una línea por cambios de dosis o fármaco. Limitar al tumor y episodio del paciente vinculados documentalmente a fluoropirimidinas administradas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI). Ante un plan o prescripción sin administración, conservar el motivo documentado de no administración como contexto.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal con día, mes y año y vínculo explícito entre la fecha y el inicio efectivo de la primera línea.",
+      "complete_coverage": false
+    },
+    {
+      "id": "fecha_progresion_linea_1",
+      "reference": "cu04/102/v1/366/definicion",
+      "label": "Fecha progresion linea 1",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "clinical_scope": "Recuperar la fecha de calendario completa de la progresión valorada explícitamente por el clínico y atribuida explícitamente a primera línea. Conservar como contexto las sospechas y las fechas de informe, prueba o cambio terapéutico sin vínculo documentado con esa progresión. No completar fechas parciales ni inferir progresión por cambio de dosis o fármaco. Si hay fechas o episodios inciertos, conservar las alternativas. La imagen aislada o la fecha del estudio no acreditan progresión ni la fecha valorada por el clínico. Limitar al tumor y episodio del paciente vinculados documentalmente a fluoropirimidinas administradas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI). Ante un plan o prescripción sin administración, conservar el motivo documentado de no administración como contexto.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cita literal con día, mes y año y vínculo explícito entre la fecha y la progresión de la primera línea.",
+      "complete_coverage": false
+    },
+    {
+      "id": "dosis",
+      "value_type": "string",
+      "reference": "cu04/102/fila-368/definicion",
+      "label": "Dosis línea 1",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar la dosis literal efectivamente administrada en primera línea, numerada explícitamente. Conservar cada fármaco documentado con su cantidad y unidad originales; si constan junto a su dosis, conservar las fechas o ajustes que permiten distinguir alternativas del mismo episodio. Excluir las dosis solo previstas. No completar fármacos o unidades, hacer conversiones ni sumar cantidades. Si constan distintas dosis administradas y no hay criterio para elegir, conservarlas como propuestas separadas para revisión. Limitar al tumor y episodio del paciente vinculados documentalmente a fluoropirimidinas administradas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI). Ante un plan o prescripción sin administración, conservar el motivo documentado de no administración como contexto.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques que acrediten la administración en esa línea y el literal íntegro de cada fármaco, cantidad y unidad."
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "metodologia": "hecho-por-mencion-v2",
+  "conjunto": "regresion",
+  "casos_previstos": [
+    "CA01_afirmacion_simple",
+    "CA02_negacion_explicita",
+    "CA03_sospecha_pendiente_estudio",
+    "CA03_hipotesis_no_se_descarta",
+    "CA04_antecedente_y_negacion_actual",
+    "CA05_mencion_familiar",
+    "CA06_casilla_sin_marcar",
+    "CA07_casilla_indeterminada",
+    "CA08_repeticion_mismo_hecho",
+    "CA09_contradiccion_misma_fecha",
+    "CA10_fecha_hecho_vs_fecha_documento",
+    "CA11_gamma_dos_fechas_sin_regla",
+    "CA12_ambito_temporal_explicito",
+    "CA13_ausencia_vs_negacion",
+    "CA14_cobertura_limitada_pagina_error",
+    "CA15_paginas_sin_texto_region_ilegible",
+    "CA16_evidencia_entre_documentos",
+    "CA17_alcance_seleccion",
+    "CA18_temporalidad_tratamiento",
+    "CA19_abreviatura_sin_resolver",
+    "CA19_abreviatura_resuelta",
+    "CA20_relacion_incierta",
+    "CA21_seleccion_vacia_def_insuficiente",
+    "CA22_bloqueo_etapa",
+    "CA23_busqueda_interrumpida",
+    "CA24_region_ilegible_con_etiqueta",
+    "CA25_sin_seleccion_variables"
+  ],
+  "motores": [
+    {
+      "motor": "qwen2.5:7b-instruct-q4_K_M",
+      "casos": [
+        27,
+        0,
+        0
+      ],
+      "calidad": {
+        "abstencion": {
+          "aciertos": 0,
+          "total": 3
+        },
+        "estado": {
+          "aciertos": 3,
+          "total": 29
+        },
+        "evidencia": {
+          "aciertos": 4,
+          "total": 24
+        },
+        "evidencia_del_hecho": {
+          "aciertos": 4,
+          "total": 24
+        },
+        "fecha": {
+          "aciertos": 3,
+          "total": 10
+        },
+        "polaridad": {
+          "aciertos": 5,
+          "total": 23
+        },
+        "rol": {
+          "aciertos": 5,
+          "total": 24
+        },
+        "seleccion_temporal": {
+          "aciertos": 1,
+          "total": 1
+        },
+        "sujeto": {
+          "aciertos": 5,
+          "total": 23
+        },
+        "unidad": {
+          "aciertos": 1,
+          "total": 3
+        },
+        "valor": {
+          "aciertos": 1,
+          "total": 3
+        },
+        "global": {
+          "aciertos": 3,
+          "total": 29
+        }
+      },
+      "no_evaluables": {
+        "H3 pendiente: falta estado_casilla en contrato DOC→CLI": 2,
+        "H4 pendiente: temporalidad es texto libre, no distingue prescripción/administración/antecedente": 1
+      },
+      "cobertura": {
+        "interrumpida": 26,
+        "terminada": 1,
+        "sin_desenlace": 1
+      },
+      "diagnosticos": {
+        "evidencia_mencion_ausente": 19,
+        "cobertura_incompleta": 5,
+        "cita_no_literal": 1,
+        "evidencia_referencia_no_examinada": 3
+      },
+      "rechazos_integridad": {
+        "evidencia_mencion_ausente": 19,
+        "cita_no_literal": 1,
+        "evidencia_referencia_no_examinada": 3
+      },
+      "omisiones": {
+        "polaridad": 17,
+        "sujeto": 17,
+        "mencion": 18,
+        "fecha": 7,
+        "valor": 2,
+        "unidad": 2
+      },
+      "errores_semanticos": {
+        "estado": 7,
+        "polaridad": 1,
+        "evidencia_del_hecho": 4,
+        "evidencia": 4,
+        "sujeto": 1,
+        "rol": 3,
+        "abstencion": 1
+      },
+      "discrepancias_evaluador": {
+        "fecha": 2
+      },
+      "errores_ejecucion": [],
+      "solicitudes": 27,
+      "solicitudes_completadas": 27,
+      "inferencias_finalizadas": 27,
+      "errores_transporte": {},
+      "segundos": 144.61310935599977,
+      "latencia_por_variable": {
+        "alfa": {
+          "n": 20,
+          "mediana_s": 3.6861729530005505,
+          "total_s": 90.94941633500184
+        },
+        "ax": {
+          "n": 2,
+          "mediana_s": 3.5032450550002068,
+          "total_s": 7.0064901100004136
+        },
+        "beta": {
+          "n": 3,
+          "mediana_s": 9.158033091000107,
+          "total_s": 34.938580303999515
+        },
+        "gamma": {
+          "n": 2,
+          "mediana_s": 5.742587012000058,
+          "total_s": 11.485174024000116
+        }
+      },
+      "gpu": {
+        "muestras": 643,
+        "pico_mib": 5997,
+        "utilizacion_media_pct": 83.62674961119751
+      },
+      "residencia": [
+        [
+          "qwen2.5:7b-instruct-q4_K_M",
+          5148633988,
+          5148633988
+        ]
+      ]
+    }
+  ],
+  "ollama": "0.40.21",
+  "gpu_inicial": {
+    "nombre": "NVIDIA GeForce RTX 3060",
+    "driver": "621.14",
+    "total_mib": 12288,
+    "usada_mib": 902,
+    "utilizacion_pct": 1
+  }
+}

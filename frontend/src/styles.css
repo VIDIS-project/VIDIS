@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --color-background: #edf2f5;
+  --color-surface: #fff;
+  --color-surface-muted: #f6f8fa;
+  --color-foreground: #172b36;
+  --color-primary: #245f64;
+  --color-primary-soft: #edf5f4;
+  --color-border: #d3dee6;
+  --color-muted: #526774;
+}
+
+@layer base {
+  body {
+    @apply bg-background font-sans text-base text-foreground antialiased;
+  }
+
+  input:is([type="radio"], [type="checkbox"]) {
+    accent-color: var(--color-primary);
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary;
+  }
+}
+
+[data-tone="neutral"] {
+  --state-fill: #eef2f6;
+  --state-ink: #465968;
+  --state-edge: #d3dde5;
+  --state-highlight: #e2e8ee;
+}
+
+[data-tone="positive"] {
+  --state-fill: #ecf5ef;
+  --state-ink: #295840;
+  --state-edge: #b7d4c3;
+  --state-highlight: #d3e9da;
+}
+
+[data-tone="caution"] {
+  --state-fill: #faf3e1;
+  --state-ink: #725322;
+  --state-edge: #e4d1a0;
+  --state-highlight: #f3e5b7;
+}
+
+[data-tone="negative"] {
+  --state-fill: #faeded;
+  --state-ink: #832f36;
+  --state-edge: #e9c2c4;
+  --state-highlight: #f1d0d2;
+}
+
+.app-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0.875rem;
+  box-shadow: 0 1px 2px rgb(23 43 54 / 0.04);
+}
+
+.result-variable[data-selected="true"] {
+  border-inline-start: 3px solid var(--color-primary);
+}
+
+.result-badge {
+  display: inline-block;
+  margin-top: 0.125rem;
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+  color: var(--state-ink);
+  background: var(--state-fill);
+}
+
+.result-evidence[aria-pressed="true"] {
+  border-color: var(--state-edge);
+  box-shadow: inset 3px 0 var(--state-edge);
+}
+
+.result-viewer-error {
+  border-color: var(--state-edge);
+  color: var(--state-ink);
+  background: var(--state-fill);
+}
+
+.result-viewer-highlight {
+  background: var(--state-highlight);
+  mix-blend-mode: multiply;
+}
+
+button[aria-disabled="true"] {
+  cursor: wait;
+  opacity: 0.55;
+}
+
+.review-error {
+  border-inline-start: 2px solid #e9c2c4;
+  color: #832f36;
+  padding-inline-start: 0.625rem;
+  font-size: 0.875rem;
+}
+
+
+.review-confirm {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+.review-confirm:enabled:hover {
+  background-color: #1c5054;
+}
+
+.review-confirm:enabled:active {
+  background-color: #174348;
+}
+
+.review-confirm:disabled {
+  background-color: var(--color-muted);
+  cursor: not-allowed;
+}

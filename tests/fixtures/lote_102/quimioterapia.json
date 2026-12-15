@@ -1,0 +1,45 @@
+{
+  "positivo": [
+    {"field": "tipo_de_tratamiento1", "quote": "Quimioterapia adyuvante administrada.", "value": "Quimioterapia"},
+    {"field": "porp_sito_de_la_quimiotera", "quote": "Quimioterapia adyuvante administrada.", "value": "Adyuvante"},
+    {"field": "lineas_de_quimioterapia_re", "quote": "Total de líneas recibidas: 1.", "value": 1},
+    {"field": "linea_qt_1", "quote": "Primera línea administrada: esquema Alfa.", "value": "esquema Alfa"},
+    {"field": "ciclos_qt_1", "quote": "Recibió 6 ciclos de la primera línea.", "value": "6"},
+    {"field": "inicio_qt_linea_1", "quote": "Inició la primera línea el 12/05/2024.", "value": "12/05/2024"},
+    {"field": "fecha_progresion_linea_1", "quote": "Progresión de primera línea el 20/10/2024.", "value": "20/10/2024"}
+  ],
+  "propósitos": [
+    {"field": "porp_sito_de_la_quimiotera", "quote": "Quimioterapia neoadyuvante administrada.", "value": "Neoadyuvante"},
+    {"field": "porp_sito_de_la_quimiotera", "quote": "Administró quimioterapia paliativa.", "value": "Paliativo"},
+    {"field": "porp_sito_de_la_quimiotera", "quote": "Recibió quimioterapia con propósito curativo.", "value": "Curativo"}
+  ],
+  "contexto": [
+    {"field": "porp_sito_de_la_quimiotera", "quote": "Se prescribe quimioterapia paliativa.", "value": "Paliativo", "role": "contextual"},
+    {"field": "porp_sito_de_la_quimiotera", "quote": "Tumor en estadio IV.", "value": null, "role": "contextual"},
+    {"field": "lineas_de_quimioterapia_re", "quote": "Se prevén dos líneas de quimioterapia.", "value": 2, "role": "contextual"},
+    {"field": "linea_qt_1", "quote": "Primera línea prevista: esquema Beta.", "value": "esquema Beta", "role": "contextual"},
+    {"field": "ciclos_qt_1", "quote": "Primera línea: se prevén 8 ciclos.", "value": "8", "role": "contextual"},
+    {"field": "inicio_qt_linea_1", "quote": "Inicio previsto de primera línea el 12/05/2024.", "value": "12/05/2024", "role": "contextual"},
+    {"field": "inicio_qt_linea_1", "quote": "Se cambió el fármaco el 02/06/2024.", "value": "02/06/2024", "role": "contextual"},
+    {"field": "fecha_progresion_linea_1", "quote": "Fecha de informe: 20/10/2024.", "value": "20/10/2024", "role": "contextual"},
+    {"field": "fecha_progresion_linea_1", "quote": "Prueba de imagen el 21/10/2024.", "value": "21/10/2024", "role": "contextual"}
+  ],
+  "seguimiento": {
+    "field": "fecha_ultimo_seguimiento_l",
+    "quote": "Último seguimiento de la primera línea de FOLFOX el 12/05/2024.",
+    "value": "12/05/2024"
+  },
+  "consulta": {
+    "field": "fecha_ultimo_seguimiento_l",
+    "quote": "Última consulta el 12/05/2024.",
+    "value": null,
+    "role": "contextual"
+  },
+  "coexistencia": [
+    {"field": "linea_qt_2", "quote": "Segunda línea de quimioterapia administrada: esquema Beta.", "value": "esquema Beta"},
+    {"field": "inicio_qt_linea_3", "quote": "Inicio efectivo de la tercera línea de quimioterapia el 10/04/2025.", "value": "10/04/2025"},
+    {"field": "quimioterapia_completada", "quote": "Se suspendió definitivamente el curso de quimioterapia sin completarlo por toxicidad.", "value": "curso completado", "polarity": "negada"},
+    {"field": "motivo_fin_quimioterapia", "quote": "Se suspendió definitivamente el curso de quimioterapia sin completarlo por toxicidad.", "value": "Toxicidad"},
+    {"field": "evolucion_cancer", "quote": "Se documentó progresión del tumor en el episodio.", "value": "Progresión"}
+  ]
+}

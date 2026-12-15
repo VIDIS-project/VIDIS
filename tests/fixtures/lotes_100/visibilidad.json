@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "dictionary_ref": "ensayo/lineas_ensayo",
+  "fields": [
+    {
+      "id": "lineas_ensayo",
+      "kind": "number",
+      "variable_id": "clin_lineas_ensayo",
+      "rule_ref": "ensayo/lineas_ensayo/literal",
+      "visibility": "[tipo_de_tratamiento1(2)] = '1'"
+    },
+    {
+      "id": "inicio_ensayo",
+      "kind": "date_dmy",
+      "variable_id": "clin_inicio_ensayo",
+      "rule_ref": "ensayo/inicio_ensayo/literal",
+      "visibility": "[tipo_de_tratamiento1(2)] = '1' and [lineas_ensayo] >= '1'"
+    }
+  ],
+  "clinical": [
+    {
+      "id": "clin_lineas_ensayo",
+      "reference": "ensayo/lineas_ensayo/definicion",
+      "label": "Total sintético de líneas",
+      "form": "Ensayo de visibilidad",
+      "subject": "paciente",
+      "clinical_scope": "Recuperar Total sintético de líneas solo si es explícito.",
+      "sources": "PDF de ensayo",
+      "evidence": "Cita literal que vincule el valor y la muestra."
+    },
+    {
+      "id": "clin_inicio_ensayo",
+      "reference": "ensayo/inicio_ensayo/definicion",
+      "label": "Inicio sintético",
+      "form": "Ensayo de visibilidad",
+      "subject": "paciente",
+      "clinical_scope": "Recuperar Inicio sintético solo si es explícito.",
+      "sources": "PDF de ensayo",
+      "evidence": "Cita literal que vincule el valor y la muestra."
+    }
+  ]
+}

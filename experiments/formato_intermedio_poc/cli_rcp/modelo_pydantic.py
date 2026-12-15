@@ -1,0 +1,28 @@
+"""Reexportaciones de compatibilidad para la PoC."""
+
+from src.cu04.contracts.clinico import (
+    Cobertura as Cobertura,
+    DesenlaceBusqueda as DesenlaceBusqueda,
+    EntradaDocumental as EntradaDocumental,
+    EstadoClinico as EstadoClinico,
+    EstadoEvaluacion as EstadoEvaluacion,
+    Evidencia as Evidencia,
+    FechaDocumentada as FechaDocumentada,
+    Incidencia as Incidencia,
+    Mencion as Mencion,
+    Modelo as Modelo,
+    ParteSustentada as ParteSustentada,
+    Polaridad as Polaridad,
+    PrecisionFecha as PrecisionFecha,
+    ReferenciaDocumental as ReferenciaDocumental,
+    Relacion as Relacion,
+    ResultadoClinico as ResultadoClinico,
+    RolMencion as RolMencion,
+    SalidaClinica as SalidaClinica,
+    Sujeto as Sujeto,
+    TipoRelacion as TipoRelacion,
+    a_json as a_json,
+    comprobar_integridad as comprobar_integridad,
+    desde_datos as desde_datos,
+    desde_json as desde_json,
+)

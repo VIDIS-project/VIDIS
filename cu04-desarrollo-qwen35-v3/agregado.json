@@ -1,0 +1,126 @@
+{
+  "metodologia": "observaciones-y-controles-v3",
+  "conjunto": "desarrollo",
+  "casos_previstos": [
+    "DEV70_observaciones",
+    "DEV70_ambito",
+    "DEV70_plan"
+  ],
+  "motores": [
+    {
+      "motor": "qwen3.5:9b-q4_K_M",
+      "casos": [
+        3,
+        0,
+        0
+      ],
+      "calidad": {
+        "abstencion": {
+          "aciertos": 1,
+          "total": 1
+        },
+        "estado": {
+          "aciertos": 1,
+          "total": 4
+        },
+        "evidencia": {
+          "aciertos": 3,
+          "total": 3
+        },
+        "evidencia_del_hecho": {
+          "aciertos": 3,
+          "total": 3
+        },
+        "fecha": {
+          "aciertos": 0,
+          "total": 3
+        },
+        "polaridad": {
+          "aciertos": 3,
+          "total": 3
+        },
+        "rol": {
+          "aciertos": 0,
+          "total": 3
+        },
+        "seleccion_temporal": {
+          "aciertos": 0,
+          "total": 1
+        },
+        "sujeto": {
+          "aciertos": 0,
+          "total": 3
+        },
+        "unidad": {
+          "aciertos": 3,
+          "total": 3
+        },
+        "valor": {
+          "aciertos": 3,
+          "total": 3
+        },
+        "global": {
+          "aciertos": 1,
+          "total": 4
+        }
+      },
+      "controles": {
+        "aciertos": 0,
+        "total": 0
+      },
+      "no_evaluables": {},
+      "cobertura": {
+        "terminada": 3
+      },
+      "diagnosticos": {},
+      "rechazos_integridad": {},
+      "omisiones": {},
+      "errores_semanticos": {
+        "estado": 3,
+        "sujeto": 3,
+        "fecha": 3,
+        "rol": 3,
+        "seleccion_temporal": 1
+      },
+      "discrepancias_evaluador": {},
+      "errores_ejecucion": [],
+      "solicitudes": 3,
+      "solicitudes_completadas": 3,
+      "inferencias_finalizadas": 3,
+      "errores_transporte": {},
+      "segundos": 44.7050271220005,
+      "latencia_por_variable": {
+        "kappa": {
+          "n": 1,
+          "mediana_s": 5.5836338029994295,
+          "total_s": 5.5836338029994295
+        },
+        "omicron": {
+          "n": 2,
+          "mediana_s": 19.518310661000214,
+          "total_s": 39.03662132200043
+        }
+      },
+      "gpu": {
+        "muestras": 198,
+        "pico_mib": 7462,
+        "utilizacion_media_pct": 57.78787878787879
+      },
+      "residencia": [
+        [
+          "qwen3.5:9b-q4_K_M",
+          5862210928,
+          5862210928
+        ]
+      ]
+    }
+  ],
+  "ollama": "0.40.21",
+  "gpu_inicial": {
+    "nombre": "NVIDIA GeForce RTX 3060",
+    "driver": "621.14",
+    "total_mib": 12288,
+    "usada_mib": 881,
+    "utilizacion_pct": 0
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "version": 2,
+  "dictionary_ref": "cu04/101/datos-diagnosticos/v2",
+  "fields": [
+    {
+      "id": "c_digo_openlis",
+      "variable_id": "c_digo_openlis",
+      "kind": "text",
+      "rule_ref": "cu04/101/fila-2/correspondencia",
+      "max_length": 8000
+    },
+    {
+      "id": "c_digo_fpgmx1",
+      "variable_id": "c_digo_fpgmx1",
+      "kind": "text",
+      "rule_ref": "cu04/101/fila-3/correspondencia",
+      "max_length": 8000,
+      "omit_if_equal_to": "c_digo_openlis"
+    },
+    {
+      "id": "sexo",
+      "variable_id": "sexo",
+      "kind": "radio",
+      "rule_ref": "cu04/101/fila-39/correspondencia",
+      "options": {
+        "1": "Hombre",
+        "2": "Mujer"
+      }
+    },
+    {
+      "id": "mutaci_n_germinal_identifi",
+      "variable_id": "mutaci_n_germinal_identifi",
+      "kind": "yesno",
+      "rule_ref": "cu04/101/fila-33/correspondencia",
+      "options": {
+        "0": "No",
+        "1": "Sí"
+      }
+    },
+    {
+      "id": "gen_es",
+      "variable_id": "gen_es",
+      "kind": "checkbox",
+      "rule_ref": "cu04/101/fila-34/correspondencia",
+      "options": {
+        "0": "APC",
+        "1": "POLE",
+        "2": "POLD1",
+        "3": "MUTYH",
+        "4": "MTHL1",
+        "5": "MBD4",
+        "6": "Biallelic MMR",
+        "7": "STK11",
+        "8": "BMPR1A",
+        "9": "SMAD4",
+        "10": "PTEN",
+        "11": "RNF43",
+        "12": "GREM1",
+        "13": "BRCA1",
+        "14": "BRCA2",
+        "15": "ATM",
+        "16": "PALB2",
+        "17": "RAD51C",
+        "18": "RAD51D",
+        "19": "BRIP1",
+        "20": "BMPR2",
+        "21": "CDH1"
+      },
+      "visibility": "[mutaci_n_germinal_identifi] = '1'",
+      "visibility_ref": "inventario/R2"
+    },
+    {
+      "id": "edad_diagn_stico",
+      "variable_id": "edad_diagn_stico",
+      "kind": "text",
+      "rule_ref": "cu04/101/fila-308/correspondencia",
+      "review_only": true,
+      "temporal_scope": "Diagnóstico del tumor primario del paciente tratado con fluoropirimidinas"
+    },
+    {
+      "id": "localizaci_n_tumor",
+      "variable_id": "localizaci_n_tumor",
+      "kind": "radio",
+      "rule_ref": "cu04/101/fila-310/correspondencia",
+      "options": {
+        "1": "Colon",
+        "2": "Mama",
+        "3": "Páncreas",
+        "4": "Cabeza y cuello",
+        "5": "Pulmón",
+        "6": "Gástrico",
+        "7": "Intestino delgado",
+        "8": "Endometrio",
+        "9": "Ovario",
+        "10": "Próstata",
+        "11": "Tracto urinario",
+        "12": "Tiroides",
+        "13": "Cerebro",
+        "14": "Melanoma",
+        "15": "Piel",
+        "16": "Sarcoma"
+      },
+      "temporal_scope": "Diagnóstico del tumor primario del paciente tratado con fluoropirimidinas"
+    },
+    {
+      "id": "localizaci_n_tumor12",
+      "variable_id": "localizaci_n_tumor12",
+      "kind": "dropdown",
+      "rule_ref": "cu04/101/fila-339/correspondencia",
+      "options": {
+        "1": "Colon",
+        "2": "mama",
+        "3": "páncreas",
+        "4": "cabeza y cuello",
+        "5": "pulmón",
+        "6": "gástrico",
+        "7": "intestino delgado",
+        "8": "endometrio",
+        "9": "ovario",
+        "10": "próstata",
+        "11": "tracto urinario",
+        "12": "tiroides",
+        "13": "cerebro",
+        "14": "melanoma",
+        "15": "piel"
+      }
+    }
+  ],
+  "clinical": [
+    {
+      "id": "c_digo_openlis",
+      "value_type": "string",
+      "reference": "cu04/101/fila-2/definicion",
+      "label": "Código OpenLis",
+      "form": "Información General",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar el código OpenLis del paciente como texto literal, incluidos ceros iniciales, mayúsculas y separadores. No normalizarlo ni usarlo para inferir identidad, registro o destino. Abstenerse ante sospecha, atribución dudosa, conflicto, episodio incierto o cobertura insuficiente. La ausencia no acredita un valor negativo.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "El respaldo documental debe vincular el valor con el paciente y el hecho solicitado. Localizar la etiqueta OpenLis y el código completo. Descartar prefijos, códigos de otra fuente y códigos de muestras o familiares."
+    },
+    {
+      "id": "c_digo_fpgmx1",
+      "value_type": "string",
+      "reference": "cu04/101/fila-3/definicion",
+      "label": "Código FPGMX",
+      "form": "Información General",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar el código FPGMX del paciente como texto literal, incluidos ceros iniciales, mayúsculas y separadores. No normalizarlo ni usarlo para inferir identidad, registro o destino. Abstenerse ante sospecha, atribución dudosa, conflicto, episodio incierto o cobertura insuficiente. La ausencia no acredita un valor negativo.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "El respaldo documental debe vincular el valor con el paciente y el hecho solicitado. Localizar la etiqueta FPGMX y el código completo. Descartar prefijos, códigos de otra fuente y códigos de muestras o familiares."
+    },
+    {
+      "id": "sexo",
+      "reference": "cu04/101/fila-39/definicion",
+      "label": "Sexo",
+      "form": "Datos Sociodemográficos",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar Hombre o Mujer únicamente si el sexo del paciente está registrado expresamente. No inferir por nombre, pronombres, tratamientos o antecedentes familiares. Abstenerse ante sospecha, atribución dudosa, conflicto, episodio incierto o cobertura insuficiente. La ausencia no acredita un valor negativo.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "El respaldo documental debe vincular el valor con el paciente y el hecho solicitado. Localizar el registro explícito del sexo. Un listado de opciones sin selección acreditada no determina el campo."
+    },
+    {
+      "id": "mutaci_n_germinal_identifi",
+      "reference": "cu04/101/fila-33/definicion",
+      "label": "Mutación germinal identificada",
+      "form": "Diagnóstico",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Proponer Sí únicamente si el informe documenta en el paciente al menos una variante germinal clasificada como patogénica, diferenciándola de las VUS (variantes de significado incierto), las variantes probablemente patogénicas sin confirmación, las alteraciones somáticas del tumor, los hallazgos en familiares, los paneles parciales sin hallazgos y las sospechas. Cuando solo consten VUS, abstenerse sin proponer Sí ni No, porque este campo binario no permite distinguir VUS de variantes patogénicas. Abstenerse ante atribución dudosa, conflicto o episodio incierto. La ausencia de mención tampoco acredita No.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar los bloques que vinculen al paciente con el carácter germinal y la clasificación patogénica explícita de la variante para revisión sobre el informe original. Si coexisten una variante patogénica y una VUS, señalar los bloques que documentan el hallazgo germinal patogénico del paciente."
+    },
+    {
+      "id": "gen_es",
+      "reference": "cu04/101/fila-34/definicion",
+      "label": "Gen(es)",
+      "form": "Diagnóstico",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Evaluar cada gen del repertorio O3 de forma independiente y proponer únicamente aquellos cuya propia variante en el paciente esté documentada como germinal y patogénica, diferenciando la clasificación de cada gen. Si coexisten en el paciente una variante germinal patogénica en un gen y una VUS en otro, proponer solo el gen patogénico y omitir el gen con VUS para no mezclar clasificaciones en O3. Excluir genes listados solo como parte de un panel analizado, variantes somáticas, probablemente patogénicas sin confirmar, antecedentes familiares y sospechas. Abstenerse ante atribución dudosa, conflicto o episodio incierto. La ausencia no acredita un valor negativo. Mantener indeterminadas las opciones sin respaldo; para Biallelic MMR exigir esa categoría expresa. Otros (777) y la representación estructurada de VUS quedan pendientes.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Cada gen propuesto debe apoyarse en bloques que vinculen ese gen concreto con una variante germinal patogénica del paciente, diferenciada de cualquier VUS, hallazgo somático, mención de panel o antecedente familiar."
+    },
+    {
+      "id": "edad_diagn_stico",
+      "value_type": "string",
+      "reference": "cu04/101/fila-308/definicion",
+      "label": "Edad diagnóstico",
+      "form": "Datos Tumorales",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar la edad explícita al diagnóstico (conservando su expresión literal, por ejemplo «62 años») del tumor primario del paciente vinculado a tratamientos con fluoropirimidinas administradas (como 5-fluorouracilo/5-FU, capecitabina, FOLFOX, FOLFIRI o CAPOX/XELOX, sin ser una lista exhaustiva; excluir planes o prescripciones no administradas y la mera coocurrencia). Si existen varios diagnósticos tumorales y solo uno se vincula a fluoropirimidinas administradas, proponer únicamente la edad al diagnóstico de ese tumor. Si dos o más tumores primarios del paciente recibieron fluoropirimidinas y constan sus edades al diagnóstico, proponer cada edad candidata por separado para revisión humana sin elegir arbitrariamente. No calcular la edad a partir de fechas, usar la edad actual ni proponer rangos ambiguos de edad. Abstenerse ante sospecha, atribución dudosa, conflicto o episodio incierto. La ausencia no acredita un valor negativo.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar uno o dos bloques que vinculen al paciente, la edad explícita al diagnóstico del tumor primario y la administración de fluoropirimidinas para ese tumor.",
+      "temporal_scope": "Diagnóstico del tumor primario del paciente tratado con fluoropirimidinas"
+    },
+    {
+      "id": "localizaci_n_tumor",
+      "reference": "cu04/101/fila-310/definicion",
+      "label": "Localización tumor",
+      "form": "Datos Tumorales",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar la localización primaria expresamente documentada en O6 del tumor del paciente vinculado a fluoropirimidinas administradas (como 5-fluorouracilo/5-FU, capecitabina, FOLFOX, FOLFIRI o CAPOX/XELOX; excluir prescripciones no administradas y la mera coocurrencia). Si existen varios tumores primarios y solo uno recibió fluoropirimidinas, proponer su localización en O6 (Sarcoma requiere categoría explícita de primario). Si dos o más tumores primarios distintos recibieron fluoropirimidinas y no puede distinguirse un único primario para este campo de selección única, abstenerse sin elegir arbitrariamente. No inferir la localización primaria a partir de metástasis, lugar de biopsia, esquema terapéutico ni histología aislada. Abstenerse ante sospecha, atribución dudosa, conflicto o episodio incierto. La ausencia no acredita un valor negativo. Otros (777) y las sublocalizaciones auxiliares quedan pendientes.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar uno o dos bloques que acrediten la localización primaria explícita del paciente y su vínculo con el tumor tratado con fluoropirimidinas administradas.",
+      "temporal_scope": "Diagnóstico del tumor primario del paciente tratado con fluoropirimidinas"
+    },
+    {
+      "id": "localizaci_n_tumor12",
+      "reference": "cu04/101/fila-339/definicion",
+      "label": "Localización tumor",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar la localización expresamente documentada en O7 de un segundo tumor primario independiente del paciente (O7 no incluye Sarcoma ni Otros 777). Exigir evidencia explícita de que se trata de un segundo tumor primario atribuido al propio paciente. No proponer localizaciones de metástasis, diseminación secundaria, recidiva del mismo primario, biopsias, sospechas ni antecedentes familiares. Abstenerse si el segundo primario no pertenece a O7 (como un sarcoma), si constan varios segundos primarios distintos sin criterio para seleccionar uno en este campo único, o ante atribución dudosa, conflicto o episodio incierto. La ausencia no acredita un valor negativo. La categoría Otros y la dependencia 340/495 quedan pendientes.",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Seleccionar uno o dos bloques que vinculen explícitamente al paciente con el carácter de segundo tumor primario (no metastásico) y su localización anatómica en O7."
+    }
+  ]
+}

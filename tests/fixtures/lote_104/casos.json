@@ -1,0 +1,385 @@
+{
+  "toxicidad": {
+    "texto": [
+      "Paciente ficticio A, tumor T1, episodio E1: quimioterapia no completada por toxicidad.",
+      "Paciente ficticio A, tumor T1, episodio E1: se documentó progresión."
+    ],
+    "variables": {
+      "quimioterapia_completada": {
+        "menciones": [
+          [
+            0,
+            "curso completado",
+            "negada",
+            "candidato",
+            "paciente"
+          ]
+        ]
+      },
+      "motivo_fin_quimioterapia": {
+        "menciones": [
+          [
+            0,
+            "Toxicidad",
+            "afirmada",
+            "candidato",
+            "paciente"
+          ]
+        ]
+      },
+      "evolucion_cancer": {
+        "menciones": [
+          [
+            1,
+            "Progresión",
+            "afirmada",
+            "candidato",
+            "paciente"
+          ]
+        ]
+      }
+    }
+  },
+  "completada": {
+    "texto": [
+      "Paciente ficticio A, tumor T1, episodio E1: completó la quimioterapia.",
+      "Paciente ficticio A, tumor T1, episodio E1: recidiva sin progresión."
+    ],
+    "variables": {
+      "quimioterapia_completada": {
+        "menciones": [
+          [
+            0,
+            "Sí",
+            "afirmada",
+            "candidato",
+            "paciente"
+          ]
+        ]
+      },
+      "evolucion_cancer": {
+        "menciones": [
+          [
+            1,
+            "Recidiva",
+            "afirmada",
+            "candidato",
+            "paciente"
+          ],
+          [
+            1,
+            "Progresión",
+            "negada",
+            "candidato",
+            "paciente"
+          ]
+        ]
+      }
+    }
+  },
+  "exitus": {
+    "texto": [
+      "Paciente ficticio A, tumor T1, episodio E1: no completó la quimioterapia debido al exitus."
+    ],
+    "variables": {
+      "quimioterapia_completada": {
+        "menciones": [
+          [
+            0,
+            "curso completado",
+            "negada",
+            "candidato",
+            "paciente"
+          ]
+        ]
+      },
+      "motivo_fin_quimioterapia": {
+        "menciones": [
+          [
+            0,
+            "Exitus",
+            "afirmada",
+            "candidato",
+            "paciente"
+          ]
+        ]
+      }
+    }
+  },
+  "curso": {
+    "texto": [
+      "Paciente ficticio A, tumor T1, episodio E1: quimioterapia en curso con toxicidad."
+    ],
+    "variables": {
+      "quimioterapia_completada": {
+        "menciones": [
+          [
+            0,
+            null,
+            "indeterminada",
+            "contextual",
+            "paciente"
+          ]
+        ],
+        "entrega": {
+          "motivo_contextual": "Contexto insuficiente"
+        }
+      },
+      "motivo_fin_quimioterapia": {
+        "menciones": [
+          [
+            0,
+            null,
+            "indeterminada",
+            "contextual",
+            "paciente"
+          ]
+        ],
+        "entrega": {
+          "motivo_contextual": "Contexto insuficiente"
+        }
+      }
+    }
+  },
+  "pausa": {
+    "texto": [
+      "Paciente ficticio A, tumor T1, episodio E1: pausa temporal de quimioterapia por toxicidad."
+    ],
+    "variables": {
+      "quimioterapia_completada": {
+        "menciones": [
+          [
+            0,
+            null,
+            "indeterminada",
+            "contextual",
+            "paciente"
+          ]
+        ],
+        "entrega": {
+          "motivo_contextual": "Contexto insuficiente"
+        }
+      },
+      "motivo_fin_quimioterapia": {
+        "menciones": [
+          [
+            0,
+            null,
+            "indeterminada",
+            "contextual",
+            "paciente"
+          ]
+        ],
+        "entrega": {
+          "motivo_contextual": "Contexto insuficiente"
+        }
+      }
+    }
+  },
+  "silencio": {
+    "texto": [
+      "Paciente ficticio A, tumor T1, episodio E1: consulta de seguimiento."
+    ],
+    "variables": {}
+  },
+  "coincidencia": {
+    "texto": [
+      "Paciente ficticio A, tumor T1, episodio E1: fin definitivo sin completar la quimioterapia.",
+      "Paciente ficticio A, tumor T1, episodio E1: toxicidad en la misma fecha."
+    ],
+    "variables": {
+      "quimioterapia_completada": {
+        "menciones": [
+          [
+            0,
+            "curso completado",
+            "negada",
+            "candidato",
+            "paciente"
+          ]
+        ]
+      },
+      "motivo_fin_quimioterapia": {
+        "menciones": [
+          [
+            1,
+            null,
+            "indeterminada",
+            "contextual",
+            "paciente"
+          ]
+        ],
+        "entrega": {
+          "motivo_contextual": "Contexto insuficiente"
+        }
+      }
+    }
+  },
+  "otro_motivo": {
+    "texto": [
+      "Paciente ficticio A, tumor T1, episodio E1: fin definitivo sin completar la quimioterapia por traslado."
+    ],
+    "variables": {
+      "quimioterapia_completada": {
+        "menciones": [
+          [
+            0,
+            "curso completado",
+            "negada",
+            "candidato",
+            "paciente"
+          ]
+        ]
+      },
+      "motivo_fin_quimioterapia": {
+        "menciones": [
+          [
+            0,
+            null,
+            "indeterminada",
+            "contextual",
+            "paciente"
+          ]
+        ],
+        "entrega": {
+          "motivo_contextual": "Contexto insuficiente"
+        }
+      }
+    }
+  },
+  "contradiccion": {
+    "texto": [
+      "Paciente ficticio A, tumor T1, episodio E1: completó la quimioterapia.",
+      "Paciente ficticio A, tumor T1, episodio E1: fin definitivo sin completar la quimioterapia."
+    ],
+    "variables": {
+      "quimioterapia_completada": {
+        "menciones": [
+          [
+            0,
+            "Sí",
+            "afirmada",
+            "candidato",
+            "paciente"
+          ],
+          [
+            1,
+            "curso completado",
+            "negada",
+            "candidato",
+            "paciente"
+          ]
+        ],
+        "entrega": {
+          "relaciones": [
+            {
+              "primera_id": "M1",
+              "segunda_id": "M2",
+              "tipo": "contradiccion"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "episodios": {
+    "texto": [
+      "Paciente ficticio A, tumor T1, episodio E1: progresión en enero.",
+      "Paciente ficticio A, tumor T1, episodio E2: progresión en junio."
+    ],
+    "variables": {
+      "evolucion_cancer": {
+        "menciones": [
+          [
+            0,
+            null,
+            "indeterminada",
+            "contextual",
+            "paciente"
+          ],
+          [
+            1,
+            null,
+            "indeterminada",
+            "contextual",
+            "paciente"
+          ]
+        ],
+        "entrega": {
+          "seleccion_temporal_pendiente": true,
+          "motivo_contextual": "Contexto insuficiente",
+          "relaciones": [
+            {
+              "primera_id": "M1",
+              "segunda_id": "M2",
+              "tipo": "hechos_distintos"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "sospecha": {
+    "texto": [
+      "Paciente ficticio A, tumor T1, episodio E1: sospecha de recidiva y aumento RECIST."
+    ],
+    "variables": {
+      "evolucion_cancer": {
+        "menciones": [
+          [
+            0,
+            "Recidiva",
+            "sospechada",
+            "contextual",
+            "paciente"
+          ]
+        ],
+        "entrega": {
+          "motivo_contextual": "Contexto insuficiente"
+        }
+      }
+    }
+  },
+  "familiar": {
+    "texto": [
+      "Familiar del paciente ficticio A: recidiva del tumor T2."
+    ],
+    "variables": {
+      "evolucion_cancer": {
+        "menciones": [
+          [
+            0,
+            null,
+            "indeterminada",
+            "contextual",
+            "familiar"
+          ]
+        ],
+        "entrega": {
+          "motivo_contextual": "Contexto insuficiente"
+        }
+      }
+    }
+  },
+  "cobertura": {
+    "texto": [
+      "Paciente ficticio A, tumor T1, episodio E1: se documentó progresión."
+    ],
+    "variables": {
+      "evolucion_cancer": {
+        "menciones": [
+          [
+            0,
+            "Progresión",
+            "afirmada",
+            "candidato",
+            "paciente"
+          ]
+        ],
+        "entrega": {
+          "desenlace_busqueda": "interrumpida"
+        }
+      }
+    }
+  }
+}

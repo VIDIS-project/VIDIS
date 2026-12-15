@@ -1,0 +1,5 @@
+NOTA DE INVESTIGACIÓN FICTICIA · VIDIS
+Caso: DEMO-VIDIS-021. Código OpenLis: DEMO-VIDIS-021.
+Documentos del mismo caso simulado: informe de alta de Cirugía General y seguimiento de Oncología Médica.
+No se dispone de código FPGMX independiente.
+Datos inventados exclusivamente para pruebas; sin validez clínica.

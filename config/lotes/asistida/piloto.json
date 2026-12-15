@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "clinical": [
+    {
+      "id": "tipo_de_tratamiento1",
+      "reference": "cu04/144/fila-342/definicion",
+      "label": "Tipo de tratamiento",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "clinical_scope": "Propón por separado cada modalidad O9 efectivamente realizada para el tumor y episodio de interés, vinculados documentalmente a fluoropirimidinas administradas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI). Incluye actuaciones previas si consta su vínculo con el mismo tumor y episodio. Una descripción inequívoca puede respaldar una modalidad sin repetir su etiqueta. Excluye planes, prescripciones sin administración, contraindicaciones, actuaciones descartadas o negadas y tratamientos de otra enfermedad, tumor o episodio. El motivo documentado de no administración aporta contexto, sin acreditar tratamiento recibido.",
+      "sources": "Bloques documentales de la ejecución.",
+      "evidence": "Vincula cada modalidad a su acto realizado y a su finalidad oncológica: ciclo administrado, irradiación realizada o resección terapéutica, por ejemplo. El nombre del régimen por sí solo no acredita administración. Una biopsia diagnóstica no acredita cirugía terapéutica. Una modalidad acreditada no acredita otra."
+    },
+    {
+      "id": "fecha_ultimo_seguimiento_l",
+      "reference": "cu04/144/fila-367/definicion",
+      "label": "Fecha último seguimiento línea 1",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "clinical_scope": "Recupera la fecha completa del último seguimiento documentado del proceso tumoral (alta clínica, última consulta oncológica o exitus con fecha acreditada), vinculado al tumor y episodio de interés con fluoropirimidinas administradas. Usa esta columna solo cuando se documente la correspondencia con la primera línea del episodio. Una valoración de respuesta o progresión puede contar si documenta seguimiento del proceso tumoral, aunque ocurra durante un cambio de tratamiento. Si hay varias fechas elegibles para esta columna y no se distingue cuál es la última, propón cada candidata por separado. Si no se distingue la columna, deja la asignación pendiente. No dupliques la fecha entre columnas ni deduzcas el total de líneas.",
+      "sources": "Bloques documentales de la ejecución.",
+      "evidence": "Parte del evento clínico y selecciona su bloque y, si hace falta, el que sustenta la correspondencia con esta columna. La fecha más reciente por sí sola no acredita el último seguimiento. Excluye consultas ajenas o genéricas, citas futuras o de agenda, el inicio o la administración aislada del tratamiento y fechas de creación, modificación, firma, impresión, informe o alta administrativa sin vínculo con el evento. No completes fechas parciales."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "E1",
+  "estado_global": "procesado_con_incidencias",
+  "documentos": [
+    {
+      "id": "D1",
+      "nombre_archivo": "informe.pdf",
+      "estado_validacion": "admitido",
+      "numero_paginas": 3,
+      "paginas": [
+        {
+          "numero": 1,
+          "naturaleza": "mixto",
+          "estado": "recuperacion_limitada",
+          "elementos": [
+            {
+              "id": "B1",
+              "clase": "texto",
+              "contenido": "Texte synthétique : été, garçon, cœur.",
+              "orden": 1,
+              "localizador": "cabecera"
+            },
+            {
+              "id": "B2",
+              "clase": "descripcion",
+              "contenido": "Casilla de estado indeterminado",
+              "orden": null,
+              "localizador": "casilla inferior"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "naturaleza": "no_determinada",
+          "estado": "error_de_procesamiento",
+          "elementos": []
+        },
+        {
+          "numero": 3,
+          "naturaleza": "digital",
+          "estado": "contenido_disponible",
+          "elementos": [
+            {
+              "id": "B1",
+              "clase": "texto",
+              "contenido": "DOCUMENTO ALFA 003",
+              "orden": 1,
+              "localizador": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "nombre_archivo": "informe.pdf",
+      "estado_validacion": "admitido",
+      "numero_paginas": 1,
+      "paginas": [
+        {
+          "numero": 1,
+          "naturaleza": "digital",
+          "estado": "contenido_disponible",
+          "elementos": [
+            {
+              "id": "B1",
+              "clase": "texto",
+              "contenido": "Texte synthétique : été, garçon, cœur.",
+              "orden": 1,
+              "localizador": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "incidencias": [
+    {
+      "motivo": "Estado de la casilla indeterminado",
+      "efecto": "La región queda descrita con lectura limitada",
+      "referencia": {
+        "documento_id": "D1",
+        "pagina": 1,
+        "elemento_id": "B2",
+        "region": "casilla inferior"
+      }
+    },
+    {
+      "motivo": "Fallo de procesamiento simulado",
+      "efecto": "No hay contenido recuperado en la página",
+      "referencia": {
+        "documento_id": "D1",
+        "pagina": 2,
+        "elemento_id": null,
+        "region": null
+      }
+    }
+  ]
+}

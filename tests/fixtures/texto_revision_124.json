@@ -1,0 +1,22 @@
+{
+  "fieldIds": [
+    "tipo_de_tratamiento1",
+    "lineas_de_quimioterapia_re",
+    "linea_qt_1",
+    "ciclos_qt_1",
+    "inicio_qt_linea_1",
+    "fecha_progresion_linea_1"
+  ],
+  "text": "😀\nFamiliar: Quimioterapia adyuvante administrada.\nPaciente: Quimioterapia adyuvante administrada.\nTotal de líneas recibidas: 1.\nPrimera línea administrada: esquema Alfa.\nRecibió 6 ciclos de la primera línea.\nInició la primera línea el 12/05/2024.\nProgresión de primera línea el 20/10/2024.\t",
+  "partialField": "ciclos_qt_1",
+  "badLocationField": "fecha_progresion_linea_1",
+  "mentions": [
+    {"id": "F1", "field": "tipo_de_tratamiento1", "quote": "Familiar: Quimioterapia adyuvante administrada.", "value": "Quimioterapia", "subject": "familiar", "role": "contextual"},
+    {"id": "P1", "field": "tipo_de_tratamiento1", "quote": "Paciente: Quimioterapia adyuvante administrada.", "value": "Quimioterapia", "subject": "paciente", "role": "candidato"},
+    {"id": "N1", "field": "lineas_de_quimioterapia_re", "quote": "Total de líneas recibidas: 1.", "value": 1, "role": "contextual"},
+    {"id": "S1", "field": "linea_qt_1", "quote": "Primera línea administrada: esquema Alfa.", "value": "esquema Alfa"},
+    {"id": "C1", "field": "ciclos_qt_1", "quote": "Recibió 6 ciclos de la primera línea.", "value": "6"},
+    {"id": "D1", "field": "inicio_qt_linea_1", "quote": "Inició la primera línea el 12/05/2024.", "value": "12/05/2024"},
+    {"id": "G1", "field": "fecha_progresion_linea_1", "quote": "Progresión de primera línea el 20/10/2024.", "value": "20/10/2024"}
+  ]
+}

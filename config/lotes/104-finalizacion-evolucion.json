@@ -1,0 +1,82 @@
+{
+  "version": 2,
+  "dictionary_ref": "cu04/104",
+  "fields": [
+    {
+      "id": "quimioterapia_completada",
+      "variable_id": "quimioterapia_completada",
+      "kind": "yesno",
+      "options": {
+        "1": "Sí",
+        "0": "No"
+      },
+      "rule_ref": "cu04/104/391/correspondencia",
+      "temporal_scope": "Episodio de estudio inequívoco del tumor del paciente",
+      "negated_matches": {
+        "curso completado": 0
+      }
+    },
+    {
+      "id": "motivo_fin_quimioterapia",
+      "variable_id": "motivo_fin_quimioterapia",
+      "kind": "dropdown",
+      "options": {
+        "0": "Exitus",
+        "1": "Toxicidad"
+      },
+      "rule_ref": "cu04/104/392/correspondencia",
+      "temporal_scope": "Episodio de estudio inequívoco del tumor del paciente",
+      "visibility": "[quimioterapia_completada] = '0'",
+      "visibility_ref": "inventario/R7"
+    },
+    {
+      "id": "evolucion_cancer",
+      "variable_id": "evolucion_cancer",
+      "kind": "checkbox",
+      "options": {
+        "1": "Recidiva",
+        "2": "Progresión"
+      },
+      "rule_ref": "cu04/104/406/correspondencia",
+      "temporal_scope": "Episodio de estudio inequívoco del tumor del paciente"
+    }
+  ],
+  "clinical": [
+    {
+      "id": "quimioterapia_completada",
+      "reference": "cu04/104/391/definicion",
+      "label": "Quimioterapia completada",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "temporal_scope": "Episodio de estudio inequívoco del tumor del paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Proponer Sí si consta que se administraron todos los ciclos del esquema de quimioterapia del episodio. Proponer No si el curso consta explícitamente en curso o terminó de forma definitiva sin completarse. Distinguir ambos estados mediante el contexto de la fuente. En una extracción que utilice polaridad, el valor negado «curso completado» corresponde al curso documentado como incompleto. Una pausa sin más información, la intención de suspender, el no inicio y la ausencia de mención no acreditan No. Conservar esas menciones como contexto con el motivo de insuficiencia. Identificar al paciente, el tumor y el episodio de estudio a partir del documento. Conservar como contexto las menciones de otros sujetos, tumores o episodios y las sospechas. Si el vínculo es incierto, indicar motivo_contextual y abstenerse. Conservar las alternativas y sus relaciones; declarar contradicción solo dentro del mismo ámbito. Si hay menciones pertinentes de momentos distintos sin criterio para elegir, conservarlas y declarar seleccion_temporal_pendiente; no elegir por precedencia ni por fecha más reciente. Exigir vínculo documental del tumor y episodio con fluoropirimidinas administradas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI).",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Citas literales con documento, página y bloque que vinculen al paciente, el tumor, el episodio y el hecho. Conservar citas separadas si acreditan partes distintas; en el motivo citar el nexo causal con el fin del curso."
+    },
+    {
+      "id": "motivo_fin_quimioterapia",
+      "reference": "cu04/104/392/definicion",
+      "label": "Motivo fin quimioterapia",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "temporal_scope": "Episodio de estudio inequívoco del tumor del paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar Toxicidad o Exitus solo si la documentación atribuye expresamente a ese motivo la finalización definitiva sin completar la quimioterapia del mismo episodio. Un curso activo no acredita un motivo de fin. La coincidencia temporal, los efectos adversos sin nexo causal y las pausas no acreditan un motivo. Conservar esos casos y los motivos fuera del repertorio como contexto, sin código. Aplicar este criterio clínico también cuando se solicite únicamente el motivo. Identificar al paciente, el tumor y el episodio de estudio a partir del documento. Conservar como contexto las menciones de otros sujetos, tumores o episodios y las sospechas. Si el vínculo es incierto, indicar motivo_contextual y abstenerse. Conservar las alternativas y sus relaciones; declarar contradicción solo dentro del mismo ámbito. Si hay menciones pertinentes de momentos distintos sin criterio para elegir, conservarlas y declarar seleccion_temporal_pendiente; no elegir por precedencia ni por fecha más reciente. Exigir vínculo documental del tumor y episodio con fluoropirimidinas administradas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI).",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Citas literales con documento, página y bloque que vinculen al paciente, el tumor, el episodio y el hecho. Conservar citas separadas si acreditan partes distintas; en el motivo citar el nexo causal con el fin del curso."
+    },
+    {
+      "id": "evolucion_cancer",
+      "reference": "cu04/104/406/definicion",
+      "label": "Evolución cáncer",
+      "form": "Tratamiento del Tumor",
+      "subject": "paciente",
+      "temporal_scope": "Episodio de estudio inequívoco del tumor del paciente",
+      "complete_coverage": true,
+      "clinical_scope": "Recuperar Recidiva y Progresión como menciones separadas, solo si se documentan explícitamente para el tumor y episodio evaluados. Conservar la negación explícita de cada opción con su cita. El silencio sobre una opción la deja indeterminada. La progresión debe constar como valoración explícita del clínico. No inferir recidiva ni progresión de imágenes, síntomas, respuesta al tratamiento ni medidas RECIST. Identificar al paciente, el tumor y el episodio de estudio a partir del documento. Conservar como contexto las menciones de otros sujetos, tumores o episodios y las sospechas. Si el vínculo es incierto, indicar motivo_contextual y abstenerse. Conservar las alternativas y sus relaciones; declarar contradicción solo dentro del mismo ámbito. Si hay menciones pertinentes de momentos distintos sin criterio para elegir, conservarlas y declarar seleccion_temporal_pendiente; no elegir por precedencia ni por fecha más reciente. Exigir vínculo documental del tumor y episodio con fluoropirimidinas administradas (por ejemplo, 5-FU, capecitabina, FOLFOX o FOLFIRI).",
+      "sources": "Bloques con texto recuperado de PDF o de notas pegadas admitidas por DOC-001.",
+      "evidence": "Citas literales con documento, página y bloque que vinculen al paciente, el tumor, el episodio y el hecho. Conservar citas separadas si acreditan partes distintas; en el motivo citar el nexo causal con el fin del curso."
+    }
+  ]
+}

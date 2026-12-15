@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "dictionary_ref": "ensayo/muestra/1",
+  "fields": [
+    {
+      "id": "codigo",
+      "kind": "text",
+      "variable_id": "clin_codigo",
+      "rule_ref": "ensayo/codigo/literal",
+      "max_length": 40
+    },
+    {
+      "id": "cantidad",
+      "kind": "number",
+      "variable_id": "clin_cantidad",
+      "rule_ref": "ensayo/cantidad/literal"
+    }
+  ],
+  "clinical": [
+    {
+      "id": "clin_codigo",
+      "reference": "ensayo/codigo/definicion",
+      "label": "Código de muestra",
+      "form": "Ensayo muestra",
+      "subject": "paciente",
+      "clinical_scope": "Recuperar Código de muestra solo si se documenta literalmente.",
+      "sources": "PDF de ensayo",
+      "evidence": "Cita literal que vincule el valor y la muestra."
+    },
+    {
+      "id": "clin_cantidad",
+      "reference": "ensayo/cantidad/definicion",
+      "label": "Cantidad de muestra",
+      "form": "Ensayo muestra",
+      "subject": "paciente",
+      "clinical_scope": "Recuperar Cantidad de muestra solo si se documenta literalmente.",
+      "sources": "PDF de ensayo",
+      "evidence": "Cita literal que vincule el valor y la muestra."
+    }
+  ]
+}

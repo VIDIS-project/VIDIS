@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dictionary_ref": "ensayo/103/362",
+  "fields": [{
+    "id": "lineas_de_quimioterapia_re",
+    "kind": "number",
+    "variable_id": "total_lineas_ensayo_103",
+    "rule_ref": "ensayo/103/362/literal"
+  }],
+  "clinical": [{
+    "id": "total_lineas_ensayo_103",
+    "reference": "ensayo/103/362/definicion",
+    "label": "Total sintético de líneas recibidas",
+    "form": "Ensayo de visibilidad de la #103",
+    "subject": "paciente",
+    "clinical_scope": "Recuperar el total explícito de líneas de quimioterapia recibidas en la muestra sintética.",
+    "sources": "PDF sintético de ensayo",
+    "evidence": "Cita literal que contiene el total de líneas recibidas."
+  }]
+}

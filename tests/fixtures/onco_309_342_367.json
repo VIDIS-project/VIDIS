@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "dictionary_ref": "inventario-redcap/O5-O9/fila-367/prueba-sintetica",
+  "fields": [
+    {
+      "id": "tipo_tumor1",
+      "kind": "dropdown",
+      "options": {"1": "Sólido", "2": "Leucemia", "3": "Linfoma"},
+      "prefix": "Tipo de tumor:",
+      "matches": {"sólido": 1},
+      "rule_ref": "issue-17/tipo-tumor-explicito"
+    },
+    {
+      "id": "tipo_de_tratamiento1",
+      "kind": "checkbox",
+      "options": {"1": "Cirugía", "2": "Quimioterapia", "3": "Radioterapia", "4": "Inmunoterapia"},
+      "clinical_scope": "Tratamiento del tumor efectivamente realizado. Conserva como contexto un tratamiento previsto, prescrito o programado sin evidencia de realización.",
+      "matches": {"Recibió quimioterapia.": 2},
+      "rule_ref": "issue-17/tratamiento-recibido-explicito"
+    },
+    {
+      "id": "fecha_ultimo_seguimiento_l",
+      "kind": "date_dmy",
+      "prefix": "El último seguimiento de la primera línea fue el",
+      "context_prefix": "Última consulta el",
+      "visibility": "sin condición visible en el escaneo",
+      "rule_ref": "issue-17/seguimiento-primera-linea-explicito"
+    }
+  ]
+}

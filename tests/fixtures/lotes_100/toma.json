@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "dictionary_ref": "ensayo/toma/1",
+  "fields": [
+    {
+      "id": "fecha",
+      "kind": "date_dmy",
+      "variable_id": "clin_fecha",
+      "rule_ref": "ensayo/fecha/literal"
+    },
+    {
+      "id": "tipo",
+      "kind": "dropdown",
+      "variable_id": "clin_tipo",
+      "rule_ref": "ensayo/tipo/literal",
+      "options": {
+        "11": "Alfa",
+        "22": "Beta"
+      },
+      "visibility": "[cantidad] >= '2'"
+    }
+  ],
+  "clinical": [
+    {
+      "id": "clin_fecha",
+      "reference": "ensayo/fecha/definicion",
+      "label": "Fecha de toma",
+      "form": "Ensayo toma",
+      "subject": "paciente",
+      "clinical_scope": "Recuperar Fecha de toma solo si se documenta literalmente.",
+      "sources": "PDF de ensayo",
+      "evidence": "Cita literal que vincule el valor y la muestra."
+    },
+    {
+      "id": "clin_tipo",
+      "reference": "ensayo/tipo/definicion",
+      "label": "Tipo de muestra",
+      "form": "Ensayo toma",
+      "subject": "paciente",
+      "clinical_scope": "Recuperar Tipo de muestra solo si se documenta literalmente.",
+      "sources": "PDF de ensayo",
+      "evidence": "Cita literal que vincule el valor y la muestra."
+    }
+  ]
+}

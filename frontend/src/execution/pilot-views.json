@@ -1,0 +1,126 @@
+{
+  "seguimiento": [
+    {
+      "campo_id": "tipo_tumor1",
+      "valor": 1,
+      "estado_clinico": "respaldado",
+      "estado_preparacion": "validado",
+      "incorporacion": "pendiente",
+      "motivo": null,
+      "evidencias": [
+        {
+          "documento_id": "D1",
+          "archivo": "onco_digital_seguimiento.pdf",
+          "pagina": 1,
+          "bloque_id": "B1",
+          "fragmento": "Tipo de tumor: sólido."
+        }
+      ]
+    },
+    {
+      "campo_id": "tipo_de_tratamiento1",
+      "valor": [
+        2
+      ],
+      "estado_clinico": "respaldado",
+      "estado_preparacion": "validado",
+      "incorporacion": "pendiente",
+      "motivo": null,
+      "evidencias": [
+        {
+          "documento_id": "D1",
+          "archivo": "onco_digital_seguimiento.pdf",
+          "pagina": 1,
+          "bloque_id": "B2",
+          "fragmento": "Recibió quimioterapia."
+        }
+      ],
+      "opciones": {
+        "1": "indeterminada",
+        "2": "marcada",
+        "3": "indeterminada",
+        "4": "indeterminada"
+      }
+    },
+    {
+      "campo_id": "fecha_ultimo_seguimiento_l",
+      "valor": "12/05/2024",
+      "estado_clinico": "respaldado",
+      "estado_preparacion": "validado",
+      "incorporacion": "pendiente",
+      "motivo": null,
+      "evidencias": [
+        {
+          "documento_id": "D1",
+          "archivo": "onco_digital_seguimiento.pdf",
+          "pagina": 1,
+          "bloque_id": "B3",
+          "fragmento": "El último seguimiento de la primera línea fue el 12/05/2024."
+        }
+      ],
+      "visibilidad": "sin condición visible en el escaneo"
+    }
+  ],
+  "consulta": [
+    {
+      "campo_id": "tipo_tumor1",
+      "valor": 1,
+      "estado_clinico": "respaldado",
+      "estado_preparacion": "validado",
+      "incorporacion": "pendiente",
+      "motivo": null,
+      "evidencias": [
+        {
+          "documento_id": "D1",
+          "archivo": "onco_digital_consulta.pdf",
+          "pagina": 1,
+          "bloque_id": "B1",
+          "fragmento": "Tipo de tumor: sólido."
+        }
+      ]
+    },
+    {
+      "campo_id": "tipo_de_tratamiento1",
+      "valor": [
+        2
+      ],
+      "estado_clinico": "respaldado",
+      "estado_preparacion": "validado",
+      "incorporacion": "pendiente",
+      "motivo": null,
+      "evidencias": [
+        {
+          "documento_id": "D1",
+          "archivo": "onco_digital_consulta.pdf",
+          "pagina": 1,
+          "bloque_id": "B2",
+          "fragmento": "Recibió quimioterapia."
+        }
+      ],
+      "opciones": {
+        "1": "indeterminada",
+        "2": "marcada",
+        "3": "indeterminada",
+        "4": "indeterminada"
+      }
+    },
+    {
+      "campo_id": "fecha_ultimo_seguimiento_l",
+      "valor": null,
+      "estado_clinico": "ambiguo_o_insuficiente",
+      "estado_preparacion": "sin_dato",
+      "incorporacion": "pendiente",
+      "motivo": "Falta vínculo con el seguimiento de la primera línea",
+      "evidencias": [
+        {
+          "documento_id": "D1",
+          "archivo": "onco_digital_consulta.pdf",
+          "pagina": 1,
+          "bloque_id": "B3",
+          "fragmento": "Última consulta el 12/05/2024."
+        }
+      ],
+      "visibilidad": "sin condición visible en el escaneo"
+    }
+  ]
+}
