@@ -1,5 +1,8 @@
 # VIDIS — Extracción de información clínica para investigación
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white) ![PaddleOCR](https://img.shields.io/badge/PaddleOCR-2B67D1?style=for-the-badge) ![Ollama](https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white)<br>
+![React](https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-8C6A43?style=for-the-badge&logo=bun&logoColor=white) ![REDCap](https://img.shields.io/badge/REDCap-7D2D40?style=for-the-badge) ![AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-A42E2B?style=for-the-badge)
+
 [English](README.md) · Español
 
 VIDIS (CU-04) ayuda al personal investigador a convertir documentos clínicos en datos estructurados para estudios. La aplicación local ingiere PDF y notas de un paciente declarado, propone valores con evidencia de origen, los mapea al catálogo de variables REDCap y permite revisarlos antes de exportar un CSV local.
@@ -27,7 +30,7 @@ VIDIS (CU-04) ayuda al personal investigador a convertir documentos clínicos en
 | React, TypeScript, Vite | Aplicación web y compilación de producción. |
 | Bun | Instalación bloqueada de dependencias y scripts del frontend. |
 | uv | Entorno y dependencias Python bloqueadas. |
-| Vitest, pytest | El frontend usa Vitest. Las pruebas Python usan `unittest`; este repositorio no usa pytest. |
+| Vitest, unittest | El frontend usa Vitest; las pruebas Python usan `unittest`. |
 
 ## Arquitectura
 
