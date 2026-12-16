@@ -4,6 +4,8 @@ Run against the independent clean-history distribution. No industrial or clinica
 
 ## Completed
 
+- Added the verbatim GNU AGPL version 3 license text and identified project-authored software code as `AGPL-3.0-only` in `pyproject.toml`, `frontend/package.json`, README files and `NOTICE`. The REDCap dictionary, datasets/results, fictional examples and third-party assets are explicitly kept under their separate permissions/notices.
+- Reviewed declared direct dependencies and bundled Inter notice for material conflicts. PyMuPDF offers AGPL-3.0 or a commercial route; the selected AGPL-3.0-only project license can use its AGPL route. The bundled Inter font remains under OFL-1.1. No material incompatibility was found in the reviewed direct dependencies; this was not a full transitive SBOM/legal opinion.
 - Confirmed quick-demo fields **Código OpenLis (2)**, **Sexo (39)** and **Edad diagnóstico (308)** against the included diagnostic configuration and fictional example reference sheet.
 - Restored only `demo/ocr_benchmark/fixtures.py` and `demo/ocr_benchmark/sintetico.json`, both synthetic inputs required by the retained OCR unit tests. Excluded OCR benchmark source corpora and real-document annotations remain absent.
 - Removed dependencies on excluded historical benchmark Markdown from two tests by replacing their inputs with minimal synthetic manifests; the validation and selection behavior remains covered.

@@ -107,6 +107,10 @@ The `examples/clinical-demo/` collection was written from scratch and authorized
 
 Publication of the source code, architecture, REDCap variable dictionary and aggregated experimental results has been confirmed by Ceres. The team holds the project exploitation rights. Real clinical source documents, individual evidence, screenshots, historical video and the uncleared presentation are excluded. The [privacy and publication report](docs/PORTFOLIO_PRIVACY.md) and [file inventory](docs/PUBLICATION_INVENTORY.md) describe this clean-history distribution, prepared from the [original academic repository](https://github.com/lucasmtnz23/cu04-extraccion-clinica).
 
+## License and data rights
+
+Project-authored software code is licensed under **GNU AGPL-3.0-only**; see [`LICENSE`](LICENSE). This code license does not relicense third-party software or assets, the REDCap dictionary, experimental datasets/results, or the fictional clinical examples. Their notices and publication permissions remain separate; see [third-party notices](docs/THIRD_PARTY_NOTICES.md) and the [privacy report](docs/PORTFOLIO_PRIVACY.md).
+
 ## Team
 
 **[Lucas Andrea Martínez Calveiro](https://github.com/lucasmtnz23) · [Martín Rodríguez Penedo](https://github.com/marrtinpenedo) · [Santiago Pereira Olmeda](https://github.com/santipereeira) · [Carlos Rodríguez Pérez](https://github.com/carlosrodriguezperez)** — project authors, with equal attribution.

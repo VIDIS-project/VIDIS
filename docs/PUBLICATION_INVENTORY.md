@@ -5,6 +5,8 @@ This manifest enumerates the files included in the local clean-history VIDIS dis
 ## Included scope
 
 - Complete VIDIS application, local API, frontend, REDCap catalogue/configuration, tests and locked dependencies.
+- Project-authored software code licensed as GNU AGPL-3.0-only; complete text in `LICENSE` and scope/attribution in `NOTICE`.
+- Third-party notices and Inter OFL-1.1 text; the code license does not relicense data, dictionary, examples or third-party assets.
 - Technical documentation, contracts, bilingual READMEs and authorized aggregate historical results.
 - Fictional clinical demo collection, synthetic regression PDFs and the synthetic OCR fixture generator/config used by existing tests.
 - No row-level historical evaluation evidence or individual `detalle.json` results.
@@ -19,12 +21,14 @@ This manifest enumerates the files included in the local clean-history VIDIS dis
 
 ## Exact included file paths
 
-Total: **294** files.
+Total: **296** files.
 
 ```text
 .gitattributes
 .gitignore
 ARCHITECTURE.md
+LICENSE
+NOTICE
 README.es.md
 README.md
 config/lotes/101-datos-diagnosticos.json

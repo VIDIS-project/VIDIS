@@ -1,6 +1,7 @@
 {
   "name": "cu04-web",
   "private": true,
+  "license": "AGPL-3.0-only",
   "type": "module",
   "packageManager": "bun@1.3.1",
   "scripts": {

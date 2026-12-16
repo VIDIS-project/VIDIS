@@ -1,0 +1,14 @@
+Copyright (C) 2026 The VIDIS authors:
+  Lucas Andrea Martínez Calveiro
+  Martín Rodríguez Penedo
+  Santiago Pereira Olmeda
+  Carlos Rodríguez Pérez
+
+Project-authored software code in this repository is licensed under the GNU
+Affero General Public License, version 3 only (SPDX-License-Identifier:
+AGPL-3.0-only). See LICENSE for the complete license text.
+
+This notice does not change the separate terms or permissions for third-party
+software and assets, the REDCap variable dictionary, experimental datasets or
+results, or the fictional clinical examples. See docs/THIRD_PARTY_NOTICES.md
+and docs/PORTFOLIO_PRIVACY.md.
