@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Render simple SVG comparisons from authorized historical aggregate metrics."""
+"""Render editable SVGs and high-resolution PNGs from authorized aggregates."""
 
 from pathlib import Path
 from xml.sax.saxutils import escape
+
+import pymupdf
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "assets"
@@ -18,22 +20,35 @@ def chart(filename: str, title: str, subtitle: str, labels: list[str], values: l
         y = top + i * row_gap
         bar_width = value * scale
         rows.append(
-            f'<text x="{left-18}" y="{y+23}" text-anchor="end" class="label">{escape(label)}</text>'
-            f'<rect x="{left}" y="{y}" width="{bar_width:.1f}" height="{bar_h}" rx="9" class="bar bar{i}"/>'
-            f'<text x="{left+bar_width+14:.1f}" y="{y+24}" class="value">{value:.2f}{unit}</text>'
+            f'<text x="{left-18}" y="{y+23}" text-anchor="end" font-family="Arial,sans-serif" '
+            f'font-size="16" font-weight="600" fill="#23324a">{escape(label)}</text>'
+            f'<rect x="{left}" y="{y}" width="{bar_width:.1f}" height="{bar_h}" rx="9" '
+            f'fill="{"#4577c5" if i == 0 else "#26a69a"}"/>'
+            f'<text x="{left+bar_width+14:.1f}" y="{y+24}" font-family="Arial,sans-serif" '
+            f'font-size="16" font-weight="700" fill="#15243b">{value:.2f}{unit}</text>'
         )
     ticks = []
     for i in range(5):
         value = maximum * i / 4
         x = left + value * scale
-        ticks.append(f'<line x1="{x:.1f}" y1="88" x2="{x:.1f}" y2="264" class="grid"/>')
-        ticks.append(f'<text x="{x:.1f}" y="283" text-anchor="middle" class="tick">{value:g}{unit}</text>')
+        ticks.append(f'<line x1="{x:.1f}" y1="88" x2="{x:.1f}" y2="264" stroke="#dbe2ec" stroke-width="1"/>')
+        ticks.append(f'<text x="{x:.1f}" y="283" text-anchor="middle" font-family="Arial,sans-serif" '
+                     f'font-size="12" fill="#65748b">{value:g}{unit}</text>')
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">
 <title id="title">{escape(title)}</title><desc id="desc">{escape(subtitle)} {escape(footnote)}</desc>
-<style>text{{font-family:Inter,Arial,sans-serif}}.bg{{fill:#f7f9fc}}.title{{font-size:23px;font-weight:700;fill:#162238}}.subtitle{{font-size:14px;fill:#53627a}}.label{{font-size:16px;font-weight:600;fill:#23324a}}.value{{font-size:16px;font-weight:700;fill:#15243b}}.tick,.note{{font-size:12px;fill:#65748b}}.grid{{stroke:#dbe2ec;stroke-width:1}}.bar{{fill:#4577c5}}.bar1{{fill:#26a69a}}.rule{{stroke:#dbe2ec}}</style>
-<rect class="bg" width="100%" height="100%" rx="18"/><text x="40" y="42" class="title">{escape(title)}</text><text x="40" y="67" class="subtitle">{escape(subtitle)}</text>
-{''.join(ticks)}{''.join(rows)}<line x1="40" y1="300" x2="960" y2="300" class="rule"/><text x="40" y="321" class="note">{escape(footnote)}</text></svg>'''
-    (OUT / filename).write_text(svg, encoding="utf-8")
+<rect width="100%" height="100%" rx="18" fill="#f7f9fc"/>
+<text x="40" y="42" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#162238">{escape(title)}</text>
+<text x="40" y="67" font-family="Arial,sans-serif" font-size="14" fill="#53627a">{escape(subtitle)}</text>
+{''.join(ticks)}{''.join(rows)}
+<line x1="40" y1="300" x2="960" y2="300" stroke="#dbe2ec"/>
+<text x="40" y="321" font-family="Arial,sans-serif" font-size="12" fill="#65748b">{escape(footnote)}</text></svg>'''
+    svg_path = OUT / filename
+    svg_path.write_text(svg, encoding="utf-8")
+    # Rasterize the same vector source at 3x (3000 px wide) to avoid differences
+    # between GitHub's SVG renderer and browser/font implementations.
+    with pymupdf.open(stream=svg.encode("utf-8"), filetype="svg") as document:
+        pixmap = document[0].get_pixmap(matrix=pymupdf.Matrix(3, 3), alpha=False)
+        pixmap.save(svg_path.with_suffix(".png"))
 
 
 def main() -> None:

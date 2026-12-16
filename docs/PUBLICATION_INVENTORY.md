@@ -19,7 +19,7 @@ This manifest enumerates the files included in the local clean-history VIDIS dis
 
 ## Exact included file paths
 
-Total: **292** files.
+Total: **294** files.
 
 ```text
 .gitattributes
@@ -59,7 +59,9 @@ docs/THIRD_PARTY_NOTICES.md
 docs/VERIFICATION_REPORT.md
 docs/architecture.mmd
 docs/assets/Inter-OFL-1.1.txt
+docs/assets/model-f1-comparison.png
 docs/assets/model-f1-comparison.svg
+docs/assets/ocr-cer-comparison.png
 docs/assets/ocr-cer-comparison.svg
 docs/extension-lotes.md
 docs/fixtures/revision-http-examples.json

@@ -14,6 +14,7 @@ Run against the independent clean-history distribution. No industrial or clinica
 - Scanned public text/config files for credentials, contact addresses and institutional configuration. The pattern scan found expected keyring/credential handling and a test placeholder, not a live secret; no email address was found. This is a heuristic check, not a proof of absence.
 - Confirmed no historical video or image assets are included. The only PDFs are the fictional demonstration and synthetic regression inputs.
 - Generated the two SVG charts with `scripts/generate_results_charts.py` from the already authorized historical aggregate metrics only.
+- The chart script also exports 3× PNGs (3000 × 990) from those editable SVGs using the project's locked PyMuPDF dependency. Both PNGs were inspected at full resolution; colors, labels, bars and footnotes are sharp, complete and free of the SVG viewer artifacts reported.
 - The deterministic collection demo starts with a local synthetic test double, but the sandbox denied binding to loopback; a browser HTTP smoke check could not complete here.
 
 ## Pending / environment limitations
