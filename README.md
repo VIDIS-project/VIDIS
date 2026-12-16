@@ -80,9 +80,9 @@ For a quick check, choose **Código OpenLis (2)**, **Sexo (39)** and **Edad diag
 
 The charts visualize the same historical aggregate results shown below; they do not represent new experiments. The OCR comparison uses 11 pages from one patient and 41 text crops. The extraction comparison uses the same 11 documents and 3 fields; its references are incomplete. These small samples do not establish clinical validity or broad performance.
 
-![Historical character error rate comparison: Tesseract and PP-OCRv6 small](docs/assets/ocr-cer-comparison.png)
+![Historical character error rate comparison: Tesseract and PP-OCRv6 small](docs/assets/ocr-cer-comparison.svg)
 
-![Historical extraction F1 comparison: OCR plus LLM and VLM](docs/assets/model-f1-comparison.png)
+![Historical extraction F1 comparison: OCR plus LLM and VLM](docs/assets/model-f1-comparison.svg)
 
 ## Historical experiments
 

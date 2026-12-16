@@ -80,9 +80,9 @@ Para una prueba rápida, selecciona **Código OpenLis (2)**, **Sexo (39)** y **E
 
 Las gráficas representan los mismos resultados agregados históricos de la tabla; no son experimentos nuevos. La comparación OCR usa 11 páginas de un paciente y 41 recortes de texto. La comparación de extracción usa los mismos 11 documentos y 3 campos, con referencias incompletas. Estas muestras pequeñas no demuestran validez clínica ni rendimiento general.
 
-![Comparación histórica de tasa de error de caracteres: Tesseract y PP-OCRv6 small](docs/assets/ocr-cer-comparison.png)
+![Comparación histórica de tasa de error de caracteres: Tesseract y PP-OCRv6 small](docs/assets/ocr-cer-comparison.svg)
 
-![Comparación histórica de F1 de extracción: OCR más LLM y VLM](docs/assets/model-f1-comparison.png)
+![Comparación histórica de F1 de extracción: OCR más LLM y VLM](docs/assets/model-f1-comparison.svg)
 
 ## Experimentos históricos
 
