@@ -33,15 +33,18 @@ VIDIS (CU-04) helps researchers turn clinical documents into structured study da
 
 ```mermaid
 flowchart TB
-    SRC["PDFs and notes"] --> DOC["DOC · Validate and read<br/>digital text or OCR"]
-    DOC -->|"Document contract: blocks, provenance, coverage, incidents"| CLI["CLI · Extract candidates<br/>with local rules or Ollama"]
-    VAR["Selected clinical variables"] --> CLI
-    CLI -->|"Clinical contract: candidates, search coverage, evidence references"| RCP["RCP · Map and validate<br/>against REDCap catalogue"]
-    CAT["Field definitions and rules"] --> RCP
-    DOC -.->|"Resolve evidence in original"| RCP
-    RCP -->|"Prepared fields and unresolved reasons"| REV["REV · Human review<br/>inspect source and decide"]
-    REV --> CSV["Reviewed local CSV"]
-    REV -->|"After human review"| INC["Optional INC · Institutional incorporation"]
+    DOC["DOC-001<br/>Document ingestion<br/>PDF · notes · OCR"]
+    CLI["CLI-001<br/>Clinical extraction<br/>Candidates · coverage · evidence"]
+    RCP["RCP-001<br/>REDCap preparation<br/>Map + validate"]
+    REV["REV-001<br/>Human review<br/>Required · check source"]
+    CSV["Local CSV export<br/>Reviewed values"]
+    INC["INC-001<br/>Institutional REDCap<br/>Not validated"]
+
+    DOC -->|"Document contract"| CLI
+    CLI -->|"Clinical contract"| RCP
+    RCP -->|"Preparation contract"| REV
+    REV -->|"Reviewed values"| CSV
+    REV -.->|"Optional route · not validated"| INC
 ```
 
 DOC supplies source blocks and provenance under the [document contract](src/cu04/contracts/documental.py). CLI returns candidate values, search coverage and evidence references under the [clinical contract](src/cu04/contracts/clinico.py); it does not make the final study decision. RCP maps candidates using the selected catalogue and preserves the evidence chain under the [preparation contract](src/cu04/contracts/preparacion.py). A reviewer inspects the original and accepts, corrects, rejects or leaves each proposal pending. Only after review can the user export a local CSV or proceed to the optional INC path. The INC module exists, but live institutional integration has not been validated. See [architecture and contracts](ARCHITECTURE.md#trazabilidad-y-acceso-a-evidencias).

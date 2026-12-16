@@ -33,15 +33,18 @@ VIDIS (CU-04) ayuda al personal investigador a convertir documentos clínicos en
 
 ```mermaid
 flowchart TB
-    SRC["PDF y notas"] --> DOC["DOC · Validar y leer<br/>texto digital u OCR"]
-    DOC -->|"Contrato documental: bloques, procedencia, cobertura e incidencias"| CLI["CLI · Extraer candidatos<br/>con reglas locales u Ollama"]
-    VAR["Variables clínicas seleccionadas"] --> CLI
-    CLI -->|"Contrato clínico: candidatos, cobertura de búsqueda, refs. de evidencia"| RCP["RCP · Mapear y validar<br/>con catálogo REDCap"]
-    CAT["Definiciones de campo y reglas"] --> RCP
-    DOC -.->|"Resolver evidencia en el original"| RCP
-    RCP -->|"Campos preparados y motivos pendientes"| REV["REV · Revisión humana<br/>consultar origen y decidir"]
-    REV --> CSV["CSV local revisado"]
-    REV -->|"Después de la revisión humana"| INC["INC opcional · Incorporación institucional"]
+    DOC["DOC-001<br/>Ingesta documental<br/>PDF · notas · OCR"]
+    CLI["CLI-001<br/>Extracción clínica<br/>Candidatos · cobertura · evidencias"]
+    RCP["RCP-001<br/>Preparación REDCap<br/>Mapeo y validación"]
+    REV["REV-001<br/>Revisión humana<br/>Obligatoria · coteja fuente"]
+    CSV["Exportación CSV local<br/>Datos revisados"]
+    INC["INC-001<br/>REDCap institucional<br/>No validado"]
+
+    DOC -->|"Contrato documental"| CLI
+    CLI -->|"Contrato clínico"| RCP
+    RCP -->|"Contrato de preparación"| REV
+    REV -->|"Valores revisados"| CSV
+    REV -.->|"Ruta opcional · no validada"| INC
 ```
 
 DOC entrega a CLI los bloques documentales con su procedencia, según el [contrato documental](src/cu04/contracts/documental.py). CLI devuelve candidatos, cobertura de búsqueda y referencias de evidencia, según el [contrato clínico](src/cu04/contracts/clinico.py); no toma la decisión final sobre los datos del estudio. RCP mapea los candidatos usando el catálogo seleccionado y conserva la cadena de evidencias, según el [contrato de preparación](src/cu04/contracts/preparacion.py). La persona revisora consulta el original y acepta, corrige, rechaza o deja pendiente cada propuesta. Solo después de revisar puede exportarse un CSV local o seguirse la ruta opcional INC. El módulo INC existe, pero no se ha validado una integración institucional real. Consulta la [arquitectura y trazabilidad](ARCHITECTURE.md#trazabilidad-y-acceso-a-evidencias).

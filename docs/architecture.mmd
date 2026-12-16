@@ -1,18 +1,13 @@
 flowchart TB
-    DOC["DOC · Read PDFs and notes; validate files, extract text/OCR, keep provenance"]
-    CLI["CLI · Extract candidate values and search coverage with local rules or Ollama"]
-    RCP["RCP · Map candidates to REDCap fields, validate and preserve evidence links"]
-    REV["REV · Required human review of proposals against the source"]
-    CSV["Local CSV export of reviewed values"]
-    INC["Optional INC · Possible institutional incorporation"]
-    VAR["Selected clinical variables"]
-    CAT["Field definitions and rules"]
+    DOC["DOC-001<br/>Document ingestion<br/>PDF · notes · OCR"]
+    CLI["CLI-001<br/>Clinical extraction<br/>Candidates · coverage · evidence"]
+    RCP["RCP-001<br/>REDCap preparation<br/>Map + validate"]
+    REV["REV-001<br/>Human review<br/>Required · check source"]
+    CSV["Local CSV export<br/>Reviewed values"]
+    INC["INC-001<br/>Institutional REDCap<br/>Not validated"]
 
-    DOC -->|"Document contract: blocks, page or text locations, coverage and incidents"| CLI
-    VAR --> CLI
-    CLI -->|"Clinical contract: candidates, search coverage, evidence references"| RCP
-    CAT --> RCP
-    DOC -.->|"Resolve evidence in original source"| RCP
-    RCP -->|"Preparation contract: mapped values, validation state, pending reasons"| REV
-    REV -->|"After review"| CSV
-    REV -->|"Optional route after review; live integration unvalidated"| INC
+    DOC -->|"Document contract"| CLI
+    CLI -->|"Clinical contract"| RCP
+    RCP -->|"Preparation contract"| REV
+    REV -->|"Reviewed values"| CSV
+    REV -.->|"Optional route · not validated"| INC
