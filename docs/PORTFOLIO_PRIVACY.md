@@ -20,7 +20,7 @@ These permissions do not extend to real clinical source documents, individual ev
 - The synthetic HTTP revision contract fixture under `docs/fixtures/revision-http-examples.json`, required by the frontend revision-contract tests and containing fictional example data.
 - Locked Python and frontend dependencies.
 - The authorized fictitious clinical demonstration collection.
-- Two application demonstration videos using the fictitious clinical collection, with preview frames from those recordings.
+- Two application demonstration videos using the fictitious clinical collection, hosted as GitHub attachments.
 - Aggregate historical result summaries only.
 
 ## Excluded
