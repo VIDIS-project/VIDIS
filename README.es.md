@@ -13,14 +13,16 @@ VIDIS (CU-04) ayuda al personal investigador a convertir documentos clínicos en
 
 Ambas grabaciones utilizan la colección clínica ficticia de demostración.
 
+### Demo 1 — Extracción clínica y revisión de evidencias (2:42)
+
 <p align="center">
-  <strong>Demo 1 · 2:42</strong><br>
   <a href="docs/assets/vidis-demo-1.mp4?raw=true"><img src="docs/assets/vidis-demo-1.jpg" alt="Extracción y revisión en VIDIS de un informe de alta ficticio" width="720"></a><br>
   <a href="docs/assets/vidis-demo-1.mp4?raw=true">▶ Ver / descargar demo 1 (MP4)</a>
 </p>
 
+### Demo 2 — Revisión y corrección de variables oncológicas (3:28)
+
 <p align="center">
-  <strong>Demo 2 · 3:28</strong><br>
   <a href="docs/assets/vidis-demo-2.mp4?raw=true"><img src="docs/assets/vidis-demo-2.jpg" alt="Revisión en VIDIS de variables extraídas de un seguimiento oncológico ficticio" width="720"></a><br>
   <a href="docs/assets/vidis-demo-2.mp4?raw=true">▶ Ver / descargar demo 2 (MP4)</a>
 </p>

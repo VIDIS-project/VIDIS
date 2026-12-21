@@ -13,14 +13,16 @@ VIDIS (CU-04) helps researchers turn clinical documents into structured study da
 
 Both recordings use the fictional clinical demonstration collection.
 
+### Demo 1 — Clinical document extraction and evidence review (2:42)
+
 <p align="center">
-  <strong>Demo 1 · 2:42</strong><br>
   <a href="docs/assets/vidis-demo-1.mp4?raw=true"><img src="docs/assets/vidis-demo-1.jpg" alt="VIDIS extraction and review of a fictional discharge report" width="720"></a><br>
   <a href="docs/assets/vidis-demo-1.mp4?raw=true">▶ Watch / download demo 1 (MP4)</a>
 </p>
 
+### Demo 2 — Oncology variable review and correction (3:28)
+
 <p align="center">
-  <strong>Demo 2 · 3:28</strong><br>
   <a href="docs/assets/vidis-demo-2.mp4?raw=true"><img src="docs/assets/vidis-demo-2.jpg" alt="VIDIS review of extracted values from a fictional oncology follow-up" width="720"></a><br>
   <a href="docs/assets/vidis-demo-2.mp4?raw=true">▶ Watch / download demo 2 (MP4)</a>
 </p>
