@@ -9,6 +9,7 @@ This manifest enumerates the files included in the local clean-history VIDIS dis
 - Third-party notices and Inter OFL-1.1 text; the code license does not relicense data, dictionary, examples or third-party assets.
 - Technical documentation, contracts, bilingual READMEs and authorized aggregate historical results.
 - Fictional clinical demo collection, synthetic regression PDFs and the synthetic OCR fixture generator/config used by existing tests.
+- Two application demonstration videos using the fictional collection and their preview images.
 - No row-level historical evaluation evidence or individual `detalle.json` results.
 
 ## Deliberately excluded source material
@@ -21,7 +22,7 @@ This manifest enumerates the files included in the local clean-history VIDIS dis
 
 ## Exact included file paths
 
-Total: **296** files.
+Total: **300** files.
 
 ```text
 .gitattributes
@@ -67,6 +68,10 @@ docs/assets/model-f1-comparison.png
 docs/assets/model-f1-comparison.svg
 docs/assets/ocr-cer-comparison.png
 docs/assets/ocr-cer-comparison.svg
+docs/assets/vidis-demo-1.jpg
+docs/assets/vidis-demo-1.mp4
+docs/assets/vidis-demo-2.jpg
+docs/assets/vidis-demo-2.mp4
 docs/extension-lotes.md
 docs/fixtures/revision-http-examples.json
 docs/investigacion-ingesta-hibrida.md

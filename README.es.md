@@ -9,6 +9,22 @@ VIDIS (CU-04) ayuda al personal investigador a convertir documentos clínicos en
 
 **Proyecto académico · Grado en Inteligencia Artificial, Universidade de Santiago de Compostela · Caso de uso de IDIS-FPGMX.** VIDIS es un prototipo de investigación, no un producto validado clínicamente ni una implantación institucional.
 
+## Demostraciones en vídeo
+
+Ambas grabaciones utilizan la colección clínica ficticia de demostración.
+
+<p align="center">
+  <strong>Demo 1 · 2:42</strong><br>
+  <a href="docs/assets/vidis-demo-1.mp4?raw=true"><img src="docs/assets/vidis-demo-1.jpg" alt="Extracción y revisión en VIDIS de un informe de alta ficticio" width="720"></a><br>
+  <a href="docs/assets/vidis-demo-1.mp4?raw=true">▶ Ver / descargar demo 1 (MP4)</a>
+</p>
+
+<p align="center">
+  <strong>Demo 2 · 3:28</strong><br>
+  <a href="docs/assets/vidis-demo-2.mp4?raw=true"><img src="docs/assets/vidis-demo-2.jpg" alt="Revisión en VIDIS de variables extraídas de un seguimiento oncológico ficticio" width="720"></a><br>
+  <a href="docs/assets/vidis-demo-2.mp4?raw=true">▶ Ver / descargar demo 2 (MP4)</a>
+</p>
+
 ## Funcionalidades
 
 - Ingesta de PDF digitales, escaneados e híbridos, además de notas pegadas.
@@ -108,7 +124,7 @@ Las evaluaciones tuvieron muestras pequeñas, referencias incompletas y dificult
 
 La colección de `examples/clinical-demo/` se redactó desde cero y se autorizó para publicación. La aplicación está diseñada para funcionar localmente; la guía de Ollama desactiva la inferencia en la nube, pero esto no constituye una garantía absoluta de privacidad. Cada usuario debe verificar el endpoint local, la configuración, los recursos OCR y el tratamiento de los archivos de entrada y salida. VIDIS no se conecta a IANUS ni a una instancia institucional real de REDCap.
 
-Ceres confirmó la publicación del código fuente, la arquitectura, el diccionario de variables REDCap y los resultados experimentales agregados. El equipo posee los derechos de explotación del proyecto. Se excluyen documentos clínicos reales, evidencia individual, capturas, vídeo histórico y la presentación pendiente de autorización. El [informe de privacidad y publicación](docs/PORTFOLIO_PRIVACY.md) y el [inventario de archivos](docs/PUBLICATION_INVENTORY.md) describen esta distribución con historial limpio, preparada desde el [repositorio académico original](https://github.com/lucasmtnz23/cu04-extraccion-clinica).
+Ceres confirmó la publicación del código fuente, la arquitectura, el diccionario de variables REDCap y los resultados experimentales agregados. El equipo posee los derechos de explotación del proyecto. Se excluyen documentos clínicos reales, evidencia individual, capturas históricas, vídeo histórico y la presentación pendiente de autorización. El [informe de privacidad y publicación](docs/PORTFOLIO_PRIVACY.md) y el [inventario de archivos](docs/PUBLICATION_INVENTORY.md) describen esta distribución con historial limpio, preparada desde el [repositorio académico original](https://github.com/lucasmtnz23/cu04-extraccion-clinica).
 
 ## Licencia y derechos sobre los datos
 

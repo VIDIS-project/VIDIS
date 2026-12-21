@@ -9,7 +9,7 @@ This distribution was prepared as a new repository with a clean Git history. It 
 - The supplied `examples/clinical-demo/` documents were written from scratch and are authorized for publication.
 - All four authors are represented equally; links are included only for profiles identifiable from the original repository/team accounts.
 
-These permissions do not extend to real clinical source documents, individual evidence, screenshots, historical video or uncleared presentation materials. The original demonstration video is known to show real anonymized IDIS documentation and is excluded. The presentation is also excluded because its redistribution was not cleared.
+These permissions do not extend to real clinical source documents, individual evidence, historical screenshots, historical video or uncleared presentation materials. The original demonstration video is known to show real anonymized IDIS documentation and is excluded. The presentation is also excluded because its redistribution was not cleared.
 
 ## Included
 
@@ -20,6 +20,7 @@ These permissions do not extend to real clinical source documents, individual ev
 - The synthetic HTTP revision contract fixture under `docs/fixtures/revision-http-examples.json`, required by the frontend revision-contract tests and containing fictional example data.
 - Locked Python and frontend dependencies.
 - The authorized fictitious clinical demonstration collection.
+- Two application demonstration videos using the fictitious clinical collection, with preview frames from those recordings.
 - Aggregate historical result summaries only.
 
 ## Excluded

@@ -9,6 +9,22 @@ VIDIS (CU-04) helps researchers turn clinical documents into structured study da
 
 **Academic project · BSc in Artificial Intelligence, University of Santiago de Compostela · IDIS-FPGMX use case.** VIDIS is a research prototype, not a clinically validated product or institutional deployment.
 
+## Video demos
+
+Both recordings use the fictional clinical demonstration collection.
+
+<p align="center">
+  <strong>Demo 1 · 2:42</strong><br>
+  <a href="docs/assets/vidis-demo-1.mp4?raw=true"><img src="docs/assets/vidis-demo-1.jpg" alt="VIDIS extraction and review of a fictional discharge report" width="720"></a><br>
+  <a href="docs/assets/vidis-demo-1.mp4?raw=true">▶ Watch / download demo 1 (MP4)</a>
+</p>
+
+<p align="center">
+  <strong>Demo 2 · 3:28</strong><br>
+  <a href="docs/assets/vidis-demo-2.mp4?raw=true"><img src="docs/assets/vidis-demo-2.jpg" alt="VIDIS review of extracted values from a fictional oncology follow-up" width="720"></a><br>
+  <a href="docs/assets/vidis-demo-2.mp4?raw=true">▶ Watch / download demo 2 (MP4)</a>
+</p>
+
 ## Capabilities
 
 - Digital, scanned and hybrid PDF ingestion, plus pasted notes.
@@ -108,7 +124,7 @@ The evaluations had small samples, incomplete references and difficulties with h
 
 The `examples/clinical-demo/` collection was written from scratch and authorized for publication. The app is designed to run locally; the documented Ollama workflow disables cloud inference, but this is not an absolute privacy guarantee. Operators should verify their local endpoint, settings, OCR resources, and handling of input and exported files. VIDIS is not connected to IANUS or a live institutional REDCap instance.
 
-Publication of the source code, architecture, REDCap variable dictionary and aggregated experimental results has been confirmed by Ceres. The team holds the project exploitation rights. Real clinical source documents, individual evidence, screenshots, historical video and the uncleared presentation are excluded. The [privacy and publication report](docs/PORTFOLIO_PRIVACY.md) and [file inventory](docs/PUBLICATION_INVENTORY.md) describe this clean-history distribution, prepared from the [original academic repository](https://github.com/lucasmtnz23/cu04-extraccion-clinica).
+Publication of the source code, architecture, REDCap variable dictionary and aggregated experimental results has been confirmed by Ceres. The team holds the project exploitation rights. Real clinical source documents, individual evidence, historical screenshots, historical video and the uncleared presentation are excluded. The [privacy and publication report](docs/PORTFOLIO_PRIVACY.md) and [file inventory](docs/PUBLICATION_INVENTORY.md) describe this clean-history distribution, prepared from the [original academic repository](https://github.com/lucasmtnz23/cu04-extraccion-clinica).
 
 ## License and data rights
 
